@@ -2438,7 +2438,7 @@ P = lambda ext: os.path.join(outdir, f'{NAME}.{ext}')
 patch = patch_front
 BACK_LEN = (len(patch_back) + 0x3FFF) & ~0x3FFF
 if FAR:   # patch area before the base: file = text + ro + data (padded to 16K) + patch area (TWO: the front area padded to 16K, then the back area, padded to 16K)
-    if BIG_TEXT and len(patch) > FRONT - 0x4000 and 'DM_PATCH_FRONT' not in os.environ:
+    if False and BIG_TEXT and len(patch) > FRONT - 0x4000 and 'DM_PATCH_FRONT' not in os.environ:
         need = (len(patch) + 0x4000 + 0xFFFF) & ~0xFFFF
         print(f'{NAME}: patch area of {len(patch):#x} bytes does not fit in {FRONT:#x} before the base; rewriting again with {need:#x}', flush=True)
         if os.environ.get('DM_IN_PROCESS') or 'nxpack_worker' in sys.executable:   # PEANUTS: run inside the app's process (pack_android.run_in_process): no exec there; it runs this again with the variable, after this run is undone

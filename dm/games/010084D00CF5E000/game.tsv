@@ -39,5 +39,5 @@ tex_flush_upload	on
 tex_dirty_upload	on
 render_cond	on
 tex_dyn_slots	on
-game_env	DM_VK_PSO_ASYNC=0
+pso_async	off
 push_desc_qcom_old	off

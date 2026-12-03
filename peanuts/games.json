@@ -154,7 +154,8 @@
     "010089701567A000",
     "0100F8D01A06E000",
     "0100A00019DE0000",
-    "010008301AA96000"
+    "010008301AA96000",
+    "010084D00CF5E000"
   ],
   "games": [
     {
@@ -1740,6 +1741,25 @@
       "contributors": [],
       "profile": "dm/games/0100B63016916000/game.tsv",
       "note": "dm/games/0100B63016916000/README.md"
+    },
+    {
+      "title_id": "010084D00CF5E000",
+      "name": "NARUTO SHIPPUDEN: Ultimate Ninja STORM 4 ROAD TO BORUTO",
+      "profile_name": "NARUTO SHIPPUDEN: Ultimate Ninja STORM 4 ROAD TO BORUTO",
+      "builds": [
+        {
+          "version": "v131072",
+          "number": 131072,
+          "display": "1.2.0"
+        }
+      ],
+      "readme_update": "1.2.0",
+      "package": "v131072",
+      "companion": null,
+      "since": null,
+      "contributors": [],
+      "profile": "dm/games/010084D00CF5E000/game.tsv",
+      "note": "dm/games/010084D00CF5E000/README.md"
     },
     {
       "title_id": "01005A20190A6000",

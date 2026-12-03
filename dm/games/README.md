@@ -168,6 +168,7 @@ One row per profile; the notes are each profile's `README.md`.
 | [Monster Train 2](010051701FB46000/README.md) | `010051701FB46000` | 1.1.1 | 18.3.5 | Unity 2022.3.54f1 IL2CPP | NVN |
 | [MotoGP 25](01006C7021024000/README.md) | `01006C7021024000` | 1.0.4 (`v262144`) | 18 | Unreal Engine 5 | NVN <!-- PEANUTS: Switch 1; observed on Android on one device with one custom driver --> |
 | [My Time at Sandrock](0100B63016916000/README.md) | `0100B63016916000` | 1.4.2.0 (provisional, packed on a PC, not run on a device) | 16.2.0 | Unity 2021.3.26f1 IL2CPP, Wwise | NVN <!-- PEANUTS: Peanuts-only profile, provisional --> |
+| [NARUTO SHIPPUDEN: Ultimate Ninja STORM 4 ROAD TO BORUTO, US release](010084D00CF5E000/README.md) | `010084D00CF5E000` | 1.2.0 | 8.2.1 | CyberConnect2 NUCC, Scaleform GFx on OpenGL | NVN, OpenGL UI <!-- PEANUTS: Peanuts-only profile --> |
 | [NARUTO X BORUTO Ultimate Ninja STORM CONNECTIONS](01005A20190A6000/README.md) | `01005A20190A6000` | 1.70 (Android bring-up) | 14.3.0 | CyberConnect2 NUCC, Scaleform GFx on OpenGL | NVN, OpenGL UI <!-- PEANUTS: Peanuts-only profile --> |
 | [NARUTO X BORUTO Ultimate Ninja STORM CONNECTIONS, US release](0100D2D0190A4000/README.md) | `0100D2D0190A4000` | 1.70 (Android bring-up) | 14.3.0 | CyberConnect2 NUCC, Scaleform GFx on OpenGL | NVN, OpenGL UI <!-- PEANUTS: Peanuts-only profile --> |
 | [Need for Speed: Hot Pursuit Remastered](010029B0118E8000/README.md) | `010029B0118E8000` | 1.0.3 | 10.4.1 | Criterion's engine (Stellar Entertainment port) | NVN |

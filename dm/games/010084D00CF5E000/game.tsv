@@ -6,7 +6,7 @@ ipa	NARUTOSHIPPUDENUltimateNinjaSTORM4ROADTOBORUTOUS.ipa
 app_category	public.app-category.games
 
 # ---- Versions ----
-build	v131072	1.2.0	main=d3016fc0c0402dfb70fba6b826ea772f subsdk0=60c6edbbfcebd4176cc301d5d9cb5a6f sdk=5fd4f531c1195e9e5510c9e73f22cd39
+build	v131072	1.2.0	main=d3016fc0c0402dfb70fba6b826ea772f
 package	v131072
 shader_versions	v131072
 

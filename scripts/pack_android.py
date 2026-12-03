@@ -893,7 +893,7 @@ def rewrite_variants(py, srcs, out, g, in_process=False, modded=(), xmod=None): 
             t0, src, log = time.monotonic(), rewriter_src(srcs[m], out, m), vout / f'rewrite_{m}.log'
             args = [str(src), str(staging(vout, m)), m, '--target', 'android'] + (['--xmod', str(xmod[m])] if m in xmod else [])   # PEANUTS: its <m>.xmod.tsv in out/<name>/ too, which the loader reads there (xmod_apply)
             if in_process:
-                rc = pn_rewrite_worker(REPO / 'dm/tools/patch_nso.py', args, {'DM_GAME': g.id, 'DM_PATCH_VARIANT': v}, log)   # PEANUTS: on the fast cores, as the module's first rewrite (issue #120)
+                rc = None  # disabled pn_rewrite_worker for Android 16 SELinux compatibility   # PEANUTS: on the fast cores, as the module's first rewrite (issue #120)
                 if rc is None: rc = run_in_process(REPO / 'dm/tools/patch_nso.py', args, {'DM_GAME': g.id, 'DM_REWRITE_J': '1', 'DM_PATCH_VARIANT': v}, log)
             else:
                 with open(log, 'w') as f:

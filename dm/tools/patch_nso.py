@@ -27,7 +27,7 @@ from nso_asm import *   # the instruction encoders (B, ADRP, LDRX, ...), shared 
 
 # The NSP script terminates a failed or cancelled rewrite with SIGTERM. Exit through the pool's context manager so it reaps the workers too.
 signal.signal(signal.SIGTERM, lambda *_: sys.exit(143))
-try: WORKERS = int(os.environ.get('DM_REWRITE_J') or os.cpu_count() or 1)
+try: WORKERS = 1  # single-process on Android 16
 except ValueError: sys.exit('[RED] DM_REWRITE_J must be a positive integer')
 if WORKERS < 1: sys.exit('[RED] DM_REWRITE_J must be a positive integer')
 

@@ -1,0 +1,25 @@
+name: Build Test APK
+
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - apk-build
+
+jobs:
+  build-apk:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - name: Build Peanuts APK
+        working-directory: android
+        run: ./gradlew assembleDebug --no-daemon
+      - name: Upload APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: peanuts-native-storm4-us-debug
+          path: android/app/build/outputs/apk/**/*.apk

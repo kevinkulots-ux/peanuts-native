@@ -22,7 +22,7 @@ mem_reserve	0x140000000
 mem_alias	0x118000000
 mem_stack	0x10000000
 mem_map_limit	off
-app_pool	0x120000000
+app_pool	0xC3800000
 # the NPDM declares 32 MB of system resource
 sys_resource	0x2000000
 

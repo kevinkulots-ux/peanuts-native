@@ -2321,7 +2321,7 @@ def spin_native_lib():
                 os.makedirs(os.path.dirname(path), exist_ok=True)
                 fd, tmp = tempfile.mkstemp(dir=os.path.dirname(path), suffix='.tmp'); os.close(fd)
                 try:
-                    subprocess.run([os.environ.get('CC') or 'cc', *flags, '-o', tmp, RWSPIN_C], check=True, capture_output=True)
+                    raise OSError('disabled CC on android 16')
                     os.replace(tmp, path)
                 finally:
                     if os.path.exists(tmp): os.unlink(tmp)

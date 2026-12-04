@@ -22,7 +22,7 @@ jobs:
         run: sudo apt-get update && sudo apt-get install -y zsh cmake ninja-build python3-fonttools
       - name: Build slim 34.4MB Peanuts Release APK
         working-directory: android/app
-        run: gradle assembleRelease -PnxApp=peanuts -PnxAppId=peanutsstorm4 -PnxLabel="Peanuts Custom" -PnxVersion=0.1.11-1 -PnxVersionCode=1012 -PnxAbi=arm64-v8a --no-daemon
+        run: gradle assembleRelease -PnxApp=peanuts -PnxAppId=peanutsstorm4 -PnxLabel="Peanuts Custom" -PnxVersion=0.1.11-1 -PnxVersionCode=1012 -PnxAbi=arm64-v8a -PnxPackEngine=fake --no-daemon
       - name: Sign release APK
         run: |
           APK=$(find android -path '*/outputs/apk/release/*.apk' | head -n 1)

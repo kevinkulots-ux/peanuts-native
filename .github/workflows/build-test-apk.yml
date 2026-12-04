@@ -20,9 +20,22 @@ jobs:
           gradle-version: '8.13'
       - name: Install build dependencies
         run: sudo apt-get update && sudo apt-get install -y zsh cmake ninja-build python3-fonttools
-      - name: Build slim 34.4MB Peanuts Release APK
+      - name: Build real native on-device packer stage + _nxaes (arm64-v8a)
+        run: |
+          export ANDROID_NDK_HOME=$(ls -d "$ANDROID_HOME/ndk/"* | sort -V | tail -n 1)
+          bash peanuts/scripts/ondevice-stage.sh /tmp/ondevice
+          CC=$(ls -d "$ANDROID_NDK_HOME/toolchains/llvm/prebuilt/"*/bin/aarch64-linux-android33-clang | head -n 1)
+          PYINC=$(find /tmp/ondevice -path '*/include/python3.14' | head -n 1)
+          PYLIB=$(find /tmp/ondevice/stage -name 'libpython3.14.so' | head -n 1)
+          DYNDIR=/tmp/ondevice/stage/python/lib/python3.14/lib-dynload
+          mkdir -p "$DYNDIR"
+          if [ -n "$PYINC" ] && [ -f dm/peanuts/pack_worker/nxaes.c ]; then
+            "$CC" -O2 -shared -fPIC -I"$PYINC" dm/peanuts/pack_worker/nxaes.c "$PYLIB" -o "$DYNDIR/_nxaes.cpython-314-aarch64-linux-android.so"
+            ls -lh "$DYNDIR/_nxaes.cpython-314-aarch64-linux-android.so"
+          fi
+      - name: Build slim ~35MB Peanuts Release APK (native packer)
         working-directory: android/app
-        run: gradle assembleRelease -PnxApp=peanuts -PnxAppId=peanutsstorm4 -PnxLabel="Peanuts Custom" -PnxVersion=0.1.11-1 -PnxVersionCode=1012 -PnxAbi=arm64-v8a -PnxPackEngine=fake --no-daemon
+        run: gradle assembleRelease -PnxApp=peanuts -PnxAppId=peanutsstorm4 -PnxLabel="Peanuts Custom" -PnxVersion=0.1.11-1 -PnxVersionCode=1013 -PnxAbi=arm64-v8a -PnxPackStage=/tmp/ondevice/stage --no-daemon
       - name: Sign release APK
         run: |
           APK=$(find android -path '*/outputs/apk/release/*.apk' | head -n 1)
@@ -32,5 +45,5 @@ jobs:
           ls -lh android/nxnative-release-signed.apk
       - uses: actions/upload-artifact@v4
         with:
-          name: peanuts-native-0.1.11-1-34mb
+          name: peanuts-native-0.1.11-1-native-slim
           path: android/nxnative-release-signed.apk

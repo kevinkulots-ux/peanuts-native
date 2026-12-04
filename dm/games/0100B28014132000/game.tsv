@@ -1,15 +1,24 @@
-program_id	0100B28014132000
-name	SAMURAI WARRIORS 5
-version	1.03
-# SAMURAI WARRIORS 5 (0100B28014132000, v1.0.3 / 196608) - Koei Tecmo KTGL engine
-modules	main subsdk1 sdk
-build_id	main	810cba3d7db83ec0c83c04a950f8190a
-build_id	subsdk1	c68642470498a189e65f3f745db5b502
-build_id	sdk	bbc88074cd99a89dda01ee7be4691612
+# SAMURAI WARRIORS 5 (0100B28014132000, v1.03 / v196608) - Koei Tecmo KTGL engine
 
+# --- Identity ---
+title_id	0100B28014132000
+program_id	0100B28014132000
+
+# --- App ---
+name	SAMURAI WARRIORS 5
+app_category	public.app-category.action-games
+
+# --- Versions ---
+build	v196608	1.03	main=810cba3d7db83ec0c83c04a950f8190a	subsdk1=c68642470498a189e65f3f745db5b502	sdk=bbc88074cd99a89dda01ee7be4691612
+package	v196608
+shader_versions	v196608
+
+# --- Files ---
+modules	main subsdk1 sdk
 romfs_marker	LINKDATA0.IDX
 zip_store	.bin:.idx:.rdb:.file:.webm:.metallib
 
+# --- Memory ---
 mem_reserve	0x100000000
 mem_alias	0x100000000
 mem_stack	0x10000000

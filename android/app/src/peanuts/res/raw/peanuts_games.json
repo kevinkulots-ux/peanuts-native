@@ -584,8 +584,8 @@
     },
     {
       "title_id": "01004BC0166CC000",
-      "name": "CRISIS CORE –FINAL FANTASY VII– REUNION",
-      "profile_name": "CRISIS CORE –FINAL FANTASY VII– REUNION",
+      "name": "CRISIS CORE \u2013FINAL FANTASY VII\u2013 REUNION",
+      "profile_name": "CRISIS CORE \u2013FINAL FANTASY VII\u2013 REUNION",
       "builds": [
         {
           "version": "v0",
@@ -931,7 +931,7 @@
     {
       "title_id": "01006C300E9F0000",
       "name": "DRAGON QUEST XI S",
-      "profile_name": "DRAGON QUEST XI S: Echoes of an Elusive Age – Definitive Edition",
+      "profile_name": "DRAGON QUEST XI S: Echoes of an Elusive Age \u2013 Definitive Edition",
       "builds": [
         {
           "version": "v262144",
@@ -1805,7 +1805,7 @@
     },
     {
       "title_id": "0100F4300BF2C000",
-      "name": "New Pokémon Snap",
+      "name": "New Pok\u00e9mon Snap",
       "profile_name": "New Pokemon Snap",
       "builds": [
         {
@@ -2258,8 +2258,8 @@
     },
     {
       "title_id": "0100000011D90000",
-      "name": "Pokémon Brilliant Diamond",
-      "profile_name": "Pokémon Brilliant Diamond",
+      "name": "Pok\u00e9mon Brilliant Diamond",
+      "profile_name": "Pok\u00e9mon Brilliant Diamond",
       "builds": [
         {
           "version": "v393216",
@@ -2277,8 +2277,8 @@
     },
     {
       "title_id": "01001F5010DFA000",
-      "name": "Pokémon Legends: Arceus",
-      "profile_name": "Pokémon Legends: Arceus",
+      "name": "Pok\u00e9mon Legends: Arceus",
+      "profile_name": "Pok\u00e9mon Legends: Arceus",
       "builds": [
         {
           "version": "v262144",
@@ -2296,8 +2296,8 @@
     },
     {
       "title_id": "0100F43008C44000",
-      "name": "Pokémon Legends: Z-A",
-      "profile_name": "Pokémon Legends: Z-A",
+      "name": "Pok\u00e9mon Legends: Z-A",
+      "profile_name": "Pok\u00e9mon Legends: Z-A",
       "builds": [
         {
           "version": "v393216",
@@ -2315,8 +2315,8 @@
     },
     {
       "title_id": "01003D200BAA2000",
-      "name": "Pokémon Mystery Dungeon: Rescue Team DX",
-      "profile_name": "Pokémon Mystery Dungeon: Rescue Team DX",
+      "name": "Pok\u00e9mon Mystery Dungeon: Rescue Team DX",
+      "profile_name": "Pok\u00e9mon Mystery Dungeon: Rescue Team DX",
       "builds": [
         {
           "version": "v0",
@@ -2336,8 +2336,8 @@
     },
     {
       "title_id": "0100A3D008C5C000",
-      "name": "Pokémon Scarlet",
-      "profile_name": "Pokémon Scarlet",
+      "name": "Pok\u00e9mon Scarlet",
+      "profile_name": "Pok\u00e9mon Scarlet",
       "builds": [
         {
           "version": "v786432",
@@ -2355,8 +2355,8 @@
     },
     {
       "title_id": "01008DB008C2C000",
-      "name": "Pokémon Shield",
-      "profile_name": "Pokémon Shield",
+      "name": "Pok\u00e9mon Shield",
+      "profile_name": "Pok\u00e9mon Shield",
       "builds": [
         {
           "version": "v458752",
@@ -2374,8 +2374,8 @@
     },
     {
       "title_id": "010018E011D92000",
-      "name": "Pokémon Shining Pearl",
-      "profile_name": "Pokémon Shining Pearl",
+      "name": "Pok\u00e9mon Shining Pearl",
+      "profile_name": "Pok\u00e9mon Shining Pearl",
       "builds": [
         {
           "version": "v393216",
@@ -2393,8 +2393,8 @@
     },
     {
       "title_id": "0100ABF008968000",
-      "name": "Pokémon Sword",
-      "profile_name": "Pokémon Sword",
+      "name": "Pok\u00e9mon Sword",
+      "profile_name": "Pok\u00e9mon Sword",
       "builds": [
         {
           "version": "v458752",
@@ -2412,8 +2412,8 @@
     },
     {
       "title_id": "01008F6008C5E000",
-      "name": "Pokémon Violet",
-      "profile_name": "Pokémon Violet",
+      "name": "Pok\u00e9mon Violet",
+      "profile_name": "Pok\u00e9mon Violet",
       "builds": [
         {
           "version": "v786432",
@@ -2431,8 +2431,8 @@
     },
     {
       "title_id": "0100187003A36000",
-      "name": "Pokémon: Let's Go, Eevee!",
-      "profile_name": "Pokémon: Let's Go, Eevee!",
+      "name": "Pok\u00e9mon: Let's Go, Eevee!",
+      "profile_name": "Pok\u00e9mon: Let's Go, Eevee!",
       "builds": [
         {
           "version": "v131072",
@@ -2452,8 +2452,8 @@
     },
     {
       "title_id": "010003F003A34000",
-      "name": "Pokémon: Let's Go, Pikachu!",
-      "profile_name": "Pokémon: Let's Go, Pikachu!",
+      "name": "Pok\u00e9mon: Let's Go, Pikachu!",
+      "profile_name": "Pok\u00e9mon: Let's Go, Pikachu!",
       "builds": [
         {
           "version": "v131072",
@@ -2563,8 +2563,8 @@
     },
     {
       "title_id": "010089B01AB44000",
-      "name": "SPY×ANYA: Operation Memories",
-      "profile_name": "SPY×ANYA Operation Memories",
+      "name": "SPY\u00d7ANYA: Operation Memories",
+      "profile_name": "SPY\u00d7ANYA Operation Memories",
       "builds": [
         {
           "version": "v65536",
@@ -3006,8 +3006,8 @@
     },
     {
       "title_id": "01003D100E9C6000",
-      "name": "The Witcher 3: Wild Hunt — Complete Edition",
-      "profile_name": "The Witcher 3: Wild Hunt — Complete Edition",
+      "name": "The Witcher 3: Wild Hunt \u2014 Complete Edition",
+      "profile_name": "The Witcher 3: Wild Hunt \u2014 Complete Edition",
       "builds": [
         {
           "version": "v458752",
@@ -3338,8 +3338,8 @@
     },
     {
       "title_id": "0100276009872000",
-      "name": "Ōkami HD",
-      "profile_name": "ŌKAMI HD",
+      "name": "\u014ckami HD",
+      "profile_name": "\u014cKAMI HD",
       "builds": [
         {
           "version": "v0",
@@ -3356,6 +3356,12 @@
       ],
       "profile": "dm/games/0100276009872000/game.tsv",
       "note": "dm/games/0100276009872000/README.md"
+    },
+    {
+      "title_id": "0100B28014132000",
+      "name": "SAMURAI WARRIORS 5",
+      "profile": "dm/games/0100B28014132000/game.tsv",
+      "note": "dm/games/0100B28014132000/README.md"
     }
   ]
 }

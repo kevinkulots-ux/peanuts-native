@@ -1755,7 +1755,7 @@
       ],
       "readme_update": "1.2.0",
       "package": "v131072",
-      "companion": false,
+      "companion": null,
       "since": null,
       "contributors": [],
       "profile": "dm/games/010084D00CF5E000/game.tsv",

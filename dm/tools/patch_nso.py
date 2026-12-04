@@ -27,7 +27,7 @@ from nso_asm import *   # the instruction encoders (B, ADRP, LDRX, ...), shared 
 
 # The NSP script terminates a failed or cancelled rewrite with SIGTERM. Exit through the pool's context manager so it reaps the workers too.
 signal.signal(signal.SIGTERM, lambda *_: sys.exit(143))
-try: WORKERS = 1  # single-process on Android 16
+try: WORKERS = int(os.environ.get('DM_REWRITE_J') or os.cpu_count() or 1)
 except ValueError: sys.exit('[RED] DM_REWRITE_J must be a positive integer')
 if WORKERS < 1: sys.exit('[RED] DM_REWRITE_J must be a positive integer')
 
@@ -2321,7 +2321,7 @@ def spin_native_lib():
                 os.makedirs(os.path.dirname(path), exist_ok=True)
                 fd, tmp = tempfile.mkstemp(dir=os.path.dirname(path), suffix='.tmp'); os.close(fd)
                 try:
-                    raise OSError('disabled CC on android 16')
+                    subprocess.run([os.environ.get('CC') or 'cc', *flags, '-o', tmp, RWSPIN_C], check=True, capture_output=True)
                     os.replace(tmp, path)
                 finally:
                     if os.path.exists(tmp): os.unlink(tmp)
@@ -2438,10 +2438,10 @@ P = lambda ext: os.path.join(outdir, f'{NAME}.{ext}')
 patch = patch_front
 BACK_LEN = (len(patch_back) + 0x3FFF) & ~0x3FFF
 if FAR:   # patch area before the base: file = text + ro + data (padded to 16K) + patch area (TWO: the front area padded to 16K, then the back area, padded to 16K)
-    if False and BIG_TEXT and len(patch) > FRONT - 0x4000 and 'DM_PATCH_FRONT' not in os.environ:
+    if BIG_TEXT and len(patch) > FRONT - 0x4000 and 'DM_PATCH_FRONT' not in os.environ:
         need = (len(patch) + 0x4000 + 0xFFFF) & ~0xFFFF
         print(f'{NAME}: patch area of {len(patch):#x} bytes does not fit in {FRONT:#x} before the base; rewriting again with {need:#x}', flush=True)
-        if os.environ.get('DM_IN_PROCESS') or 'nxpack_worker' in sys.executable:   # PEANUTS: run inside the app's process (pack_android.run_in_process): no exec there; it runs this again with the variable, after this run is undone
+        if os.environ.get('DM_IN_PROCESS'):   # PEANUTS: run inside the app's process (pack_android.run_in_process): no exec there; it runs this again with the variable, after this run is undone
             sys.exit({'rerun_env': {'DM_PATCH_FRONT': hex(need)}})
         if os.name == 'nt':   # Windows has no exec: os.execve starts a new process and ends this one, and the caller would take this one's exit as the rewrite's
             import subprocess; sys.exit(subprocess.call([sys.executable] + sys.argv, env=dict(os.environ, DM_PATCH_FRONT=hex(need))))

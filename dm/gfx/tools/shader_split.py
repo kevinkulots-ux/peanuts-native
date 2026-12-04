@@ -4652,10 +4652,6 @@ def pool(J, common, trees, zdicts, direct=None):
         except (OSError, RuntimeError, pickle.PickleError, ValueError) as e:
             print(f'split: the pool workers did not start ({cmd}: {e}); the scan runs in this process (DM_SPLIT_WORKER)', flush=True)
             J = 1
-    try:
-        import _multiprocessing
-    except ImportError:
-        J = 1
     if J <= 1: return InProcess(_pool_init, (common, trees, zdicts, direct))
     import multiprocessing
     return cf.ProcessPoolExecutor(J, initializer=_pool_init, initargs=(common, trees, zdicts, direct, multiprocessing.Lock()))

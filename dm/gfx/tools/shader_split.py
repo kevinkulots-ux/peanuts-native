@@ -4658,7 +4658,13 @@ def pool(J, common, trees, zdicts, direct=None):
             J = 1
     if J <= 1: return InProcess(_pool_init, (common, trees, zdicts, direct))
     import multiprocessing
-    return cf.ProcessPoolExecutor(J, initializer=_pool_init, initargs=(common, trees, zdicts, direct, multiprocessing.Lock()))
+    try:
+        import _multiprocessing
+        return cf.ProcessPoolExecutor(J, initializer=_pool_init, initargs=(common, trees, zdicts, direct, multiprocessing.Lock()))
+    except ImportError:
+        import threading
+        _pool_init(common, trees, zdicts, direct, threading.Lock())
+        return cf.ThreadPoolExecutor(J)
 
 class ScanCache:
     """The scan's finished jobs kept in a folder (DM_SPLIT_RESUME), so a split stopped part way scans only the jobs it had not finished. The phone's split runs

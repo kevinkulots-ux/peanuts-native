@@ -46,7 +46,7 @@ class RewriteWorkers(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
             script = root / 'pool.py'
-            script.write_text('import multiprocessing, os, signal, sys, time\nfrom pathlib import Path\nWORKERS = 2\n'
+            script.write_text('import threading as multiprocessing, os, signal, sys, time\nfrom pathlib import Path\nWORKERS = 2\n'
                               + ast.unparse(ast.Module(body=body, type_ignores=[]))
                               + f'\ndef task(n):\n    Path({tmp!r}, str(os.getpid())).touch()\n    while True: time.sleep(1)\n'
                               + '\nin_parallel(task, [(0,), (1,)])\n')

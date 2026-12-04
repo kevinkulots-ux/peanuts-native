@@ -33,9 +33,9 @@ jobs:
           "$NDK_BIN/llvm-strip" --strip-debug /tmp/ondevice/stage/python/lib/python3.14/lib-dynload/_nxyaz0.cpython-314-aarch64-linux-android.so
       - name: Build Peanuts APK
         working-directory: android/app
-        run: gradle assembleDebug -PnxApp=peanuts -PnxGames=010084D00CF5E000 -PnxAppId=peanutsstorm4 -PnxLabel="Peanuts Storm4" -PnxVersion=0.1.10-storm4 -PnxVersionCode=999 -PnxPackStage=/tmp/ondevice/stage --no-daemon
+        run: gradle assembleDebug -PnxApp=peanuts -PnxAppId=peanuts -PnxLabel="Peanuts Native" -PnxVersion=0.1.10 -PnxVersionCode=999 -PnxPackStage=/tmp/ondevice/stage --no-daemon
       - name: Upload APK
         uses: actions/upload-artifact@v4
         with:
-          name: peanuts-native-storm4-us-debug
+          name: peanuts-native-debug
           path: android/app/build/outputs/apk/**/*.apk

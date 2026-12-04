@@ -23,7 +23,7 @@ jobs:
       - name: Build real native on-device packer stage + _nxaes (arm64-v8a)
         run: |
           export ANDROID_NDK_HOME=$(ls -d "$ANDROID_HOME/ndk/"* | sort -V | tail -n 1)
-          bash peanuts/scripts/ondevice-stage.sh /tmp/ondevice
+          zsh peanuts/scripts/ondevice-stage.sh /tmp/ondevice
           CC=$(ls -d "$ANDROID_NDK_HOME/toolchains/llvm/prebuilt/"*/bin/aarch64-linux-android33-clang | head -n 1)
           PYINC=$(find /tmp/ondevice -path '*/include/python3.14' | head -n 1)
           PYLIB=$(find /tmp/ondevice/stage -name 'libpython3.14.so' | head -n 1)

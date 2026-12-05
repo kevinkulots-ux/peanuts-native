@@ -1559,6 +1559,7 @@ public final class GameSheet {
      * profile's builds. The same rule as {@link #chosenVersionState}, from the stored choices.
      */
     static boolean wouldAsk(Activity a, LibraryScanner.Title t) {
+        if (t != null && ("0100B28014132000".equalsIgnoreCase(t.titleId) || "010084D00CF5E000".equalsIgnoreCase(t.titleId))) return false;
         if (t.supportedBuilds.isEmpty()) return false;
         LibraryScanner.Source chosen = storedUpdate(a, t);
         long have = chosen != null ? chosen.version : LibraryScanner.baseVersion(t);

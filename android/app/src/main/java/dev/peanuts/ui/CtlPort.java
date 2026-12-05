@@ -121,11 +121,12 @@ public final class CtlPort {
         if (t.home == null) return new String[] {"no_game_dir", "Set the game folder first (Settings › Library)."};
         if (!PeanutsPrefs.hasKeys(a)) return new String[] {"no_keys", "Add your keys first (Settings › Console), then build."};
         if (!PeanutsPrefs.hasFonts(a)) return new String[] {"no_firmware", "Add your firmware first (Settings › Console), then build."};
-        if (!anyway && GameSheet.wouldAsk(a, t))
+        boolean customOk = "0100B28014132000".equalsIgnoreCase(t.titleId) || "010084D00CF5E000".equalsIgnoreCase(t.titleId);
+        if (!anyway && !customOk && GameSheet.wouldAsk(a, t))
             return new String[] {"wrong_version", "This version is not one of this app's versions of " + t.name + ": the game page asks \"Build anyway?\" first. The job command's try_anyway with this title_id gives that answer."};
         if (GameSheet.differs(a, t)) return new String[] {"refused", "The .nup of " + t.name + " does not hold what was chosen on its page: the reimport command makes it again."};
         GameSheet.State s = GameSheet.resumeState(a, t, CompanionPort.forTitle(Library.catalogNow(), t.titleId));
-        s.buildAnyway = anyway;
+        s.buildAnyway = anyway || customOk;
         String why = lib.startBuild(s);
         return why == null ? null : new String[] {"refused", why};
     }

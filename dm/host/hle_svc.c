@@ -771,8 +771,9 @@ uint64_t svc_dispatch(int num, uint64_t *regs, uint64_t orig_addr) {
         { static _Atomic int nl; if (g_flag.svc || atomic_fetch_add(&nl, 1) < 256) LOG("UnmapMemory %#llx -> %#llx +%#llx (contents copied back)", dst, src, size); }
         regs[0] = 0; return 0;
     }
-    case 0x06: {  // QueryMemory(MemoryInfo* out, PageInfo* pout, addr) → x1 = pageinfo
-        uint64_t mi = regs[0], addr = regs[2];
+    case 0x06:
+    case 0x07: {  // QueryMemory(MemoryInfo* out, PageInfo* pout, addr) → x1 = pageinfo
+        uint64_t mi = regs[0], addr = (num == 0x07) ? regs[1] : regs[2];
         // MemoryInfo: base(0) size(8) state(0x10) attr(0x14) perm(0x18) ...
         uint8_t *a = (uint8_t *)addr;
         uint64_t base, size, state, perm;

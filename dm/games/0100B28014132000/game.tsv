@@ -30,3 +30,11 @@ fps_limit_min	20
 fps_modes	20,30,40,45,60
 fps_hold	off
 tex_flush_upload	on
+
+fps_target	60
+vconv_range	on
+sb_gw	on
+
+# --- Shader split ---
+shader_groups	/asset/system.rdb=system /asset/MaterialEditor.rdb=material /asset/FieldEditor4.rdb=field /asset/CharacterEditor.rdb=character /asset/EventMaker3.rdb=event /asset/ScreenLayout.rdb=layout /asset/RRPreview.rdb=preview /asset/KIDSStreamResource.rdb=kids
+shader_note	Samurai Warriors 5 shaders

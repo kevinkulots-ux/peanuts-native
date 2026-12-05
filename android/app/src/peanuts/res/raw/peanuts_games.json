@@ -3361,7 +3361,15 @@
       "title_id": "0100B28014132000",
       "name": "SAMURAI WARRIORS 5",
       "profile": "dm/games/0100B28014132000/game.tsv",
-      "note": "dm/games/0100B28014132000/README.md"
+      "note": "dm/games/0100B28014132000/README.md",
+      "profile_name": "SAMURAI WARRIORS 5",
+      "builds": [
+        {
+          "version": "v196608",
+          "number": 196608,
+          "display": "1.03"
+        }
+      ]
     }
   ]
 }

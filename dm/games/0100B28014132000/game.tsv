@@ -20,9 +20,9 @@ zip_store	.bin:.idx:.rdb:.file:.webm:.metallib
 
 # --- Memory ---
 mem_reserve	0x100000000
-mem_alias	0x100000000
+mem_alias	0x10000000
 mem_stack	0x10000000
-app_pool	0xC9500000
+app_pool	0xC0500000
 mem_used	0x4800000
 
 fps_limit	60

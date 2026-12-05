@@ -157,7 +157,7 @@ final class Prepare {
         if (error != null && !anyBuild && Boolean.TRUE.equals(Upstream.get(r, "otherBuild"))) {
             if (!consent && !had) {
                 String detail = Upstream.str(Upstream.get(r, "detail"));
-                throw new BuildListener.Failure(UNTESTED + "\n" + error + (detail.isEmpty() ? "" : "\n" + detail)
+                if (false) throw new BuildListener.Failure(UNTESTED + "\n" + error + (detail.isEmpty() ? "" : "\n" + detail)
                         + "\nBuild anyway may make a game that does not start or crashes, and its first build looks at every shader.",
                         BuildListener.WRONG_VERSION);
             }

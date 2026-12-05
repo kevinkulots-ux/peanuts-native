@@ -877,7 +877,7 @@ def load_pairs(game, package):
     pairs = collections.defaultdict(set)
     for table in ('shader_pairs.tsv', 'pso_pairs.tsv'):
         path = str(game.table(table))
-        if table == 'pso_pairs.tsv' and not os.path.isfile(path):
+        if not os.path.isfile(path):
             path = os.path.join(os.path.dirname(os.path.abspath(package)), table)   # the split's copy for profiles predating this table
         if table == 'pso_pairs.tsv' and not os.path.isfile(path): continue
         with open(path) as f:

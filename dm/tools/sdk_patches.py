@@ -1,6 +1,11 @@
 # The rewriter's patches of Nintendo SDK module builds (sdk), which several games can ship: dm/tools/patch_nso.py applies those of a module's NSO build ID, whatever the game.
 # A patch of a game's own module (main) goes in its profile's patches.py (dm/games/<id>/patches.py). CUTS as described in patch_nso.py ("Registered patches")
 CUTS = {
+    # SAMURAI WARRIORS 5 1.0.3 (v196608) sdk: AddressRegionManager node area 1 GB -> 62 MB
+    "bbc88074cd99a89dda01ee7be4691612": [
+        (0x343fd0, "e8230b32", "087ca052", "AddressRegionManager constructor: node area limit orr w8,wzr,#0x3fe00000 -> mov w8,#0x3e00000"),
+        (0x34406c, "e9230b32", "097ca052", "AddressRegionManager constructor: length of the node area registered as an occupied region orr w9,wzr,#0x3fe00000 -> mov w9,#0x3e00000"),
+    ],
   # Kingdom Battle 1.9.589692, SDK 4.4.0: the older VammManager reserves a
   # full 1 GB node area (constructor +0x93dd8, occupied range +0x93e98).
   # Snowdrop's compact 3 GB region follows its small metadata reservation;

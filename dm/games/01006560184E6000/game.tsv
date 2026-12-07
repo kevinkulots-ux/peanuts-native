@@ -1,0 +1,40 @@
+# Game profile of Mortal Kombat 1 (Switch, update 1.29.0 = v1900544)
+
+# --- Identity ---
+title_id	01006560184E6000
+program_id	01006560184E6000
+
+# --- App ---
+name	Mortal Kombat 1
+ipa	MortalKombat1.ipa
+app_category	public.app-category.games
+
+# --- Versions ---
+build	v1900544 1.29.0	main=6e3d5f5c37d6a0858d2ffd8bab6946be	subsdk0=388f01d5cb42f06cd125dc739d036719	sdk=8618895246a420329b77746b960a66ab
+package	v1900544
+shader_versions	v1900544
+
+# --- Files ---
+modules	main subsdk0 sdk
+romfs_marker	MK12/Content/Paks/MK12-Switch.ucas
+zip_store	.pak:.ucas:.utoc
+
+# --- Memory ---
+mem_reserve	0x102800000
+mem_alias	0x100000000
+mem_stack	0x100000
+app_pool	0xC0500000
+sys_resource	0x5000000
+
+# --- Recommended settings ---
+recommend	any	pso_async=off
+
+# --- Shader split ---
+shader_groups	ShaderArchive-Global=global ShaderArchive-=game
+shader_note	Mortal Kombat 1 shaders (Unreal Engine 4 IoStore, update 1.29.0)
+
+# --- Frame rate ---
+fps_target	60
+present_interval	display
+fps_limit	60
+fps_limit_max	120

@@ -10,9 +10,9 @@ ipa	MortalKombat1.ipa
 app_category	public.app-category.games
 
 # --- Versions ---
-build	v1900544 1.29.0	main=6e3d5f5c37d6a0858d2ffd8bab6946be	subsdk0=388f01d5cb42f06cd125dc739d036719	sdk=8618895246a420329b77746b960a66ab
-package	v1900544
-shader_versions	v1900544
+build	1900544 1.29.0	main=6e3d5f5c37d6ab858d2ffd8bab6946be	subsdk0=388f01d5cb42f06cd125dc739d036719	sdk=8618895246a420329b77746b960a66ab
+package	1900544
+shader_versions	1900544
 
 # --- Files ---
 modules	main subsdk0 sdk

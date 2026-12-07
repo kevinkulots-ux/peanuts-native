@@ -6,6 +6,7 @@ program_id	0100B28014132000
 
 # --- App ---
 name	SAMURAI WARRIORS 5
+ipa	SamuraiWarriors5.ipa
 app_category	public.app-category.action-games
 
 # --- Versions ---
@@ -15,19 +16,19 @@ shader_versions	v196608
 
 # --- Files ---
 modules	main subsdk1 sdk
-romfs_marker	LINKDATA0.IDX
+romfs_marker	asset/FieldEditor4.rdb
 zip_store	.bin:.idx:.rdb:.file:.webm:.metallib
 
 # --- Memory ---
 mem_reserve	0x440000000
 mem_alias	0x308000000
 mem_stack	0x28000000
-app_pool	0xC0500000
-mem_used	0x4800000
+app_pool	0x100000000
+mem_used	0x48000000
 
 fps_limit	60
 fps_limit_min	20
-fps_modes	20,30,40,45,60
+fps_nodes	20,30,40,45,60
 fps_hold	off
 tex_flush_upload	on
 
@@ -36,5 +37,5 @@ vconv_range	on
 sb_gw	on
 
 # --- Shader split ---
-shader_groups	/asset/system.rdb=system /asset/MaterialEditor.rdb=material /asset/FieldEditor4.rdb=field /asset/CharacterEditor.rdb=character /asset/EventMaker3.rdb=event /asset/ScreenLayout.rdb=layout /asset/RRPreview.rdb=preview /asset/KIDSStreamResource.rdb=kids
+shader_groups	/asset/system.rdb=system /asset/MaterialEditor.rdb=material /asset/FieldEditor4.rdb=field /asset/CharacterEditor.rdb=character /asset/EventMaker3.rdb=event /asset/ScreenLayout.rdb=layout /asset/RRPReview.rdb=preview /asset/KIDSStreamResource.rdb=kids
 shader_note	Samurai Warriors 5 shaders

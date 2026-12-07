@@ -1,12 +1,8 @@
-# SAMURAI WARRIORS 5 (0100B28014132000): KTGL 60 FPS mode table patch.
+# SAMURAI WARRIORS 5 (0100B28014132000): Force 60 FPS present interval (mov w1, #1).
 
 CUTS = {
     "810cba3d7db83eccc83c04a950f8190a": [
-        (0x1ae2c44, "010000000100000002000000", "010000000000000001000000",
-         "KTGL mode table row 0 {1,1,2} -> {1,0,1} (60 fps)"),
-        (0x1ae2c5c, "020000000100000002000000", "020000000000000001000000",
-         "KTGL mode table row 1 {2,1,2} -> {2,0,1} (60 fps)"),
-        (0x1ae2c74, "030000000100000003000000", "030000000000000003000000",
-         "KTGL mode table row 2 {3,1,3} -> {3,0,3} (60 fps)"),
+        (0x8ef6d4, "e18640f9", "21008052",
+         "Force nvnWindowSetPresentInterval interval=1 (mov w1, #1) for 60 FPS"),
     ],
 }

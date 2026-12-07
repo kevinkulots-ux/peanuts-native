@@ -24,7 +24,7 @@ jobs:
         run: |
           export ANDROID_NDK_ROOT="${ANDROID_NDK_LATEST_HOME:-$ANDROID_HOME/ndk/$(ls $ANDROID_HOME/ndk | tail -n 1)}"
           zsh android/ondevice/build.sh /tmp/ondevice all
-          bash dm/peanuts/pack_worker/build.sh /tmp/ondevice/stage
+          bash dm/peanuts/pack_worker/build.sh /tmp/ondevice/stage /tmp/ondevice/py/prefix/include/python3.14
       - name: Build Peanuts APK
         working-directory: android/app
         run: gradle assembleDebug -PnxApp=peanuts -PnxAppId=peanutssw5 -PnxLabel="Peanuts SW5" -PnxVersion=0.1.11-custom -PnxVersionCode=1014 -PnxPackStage=/tmp/ondevice/stage --no-daemon

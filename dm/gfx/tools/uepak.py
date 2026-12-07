@@ -812,7 +812,7 @@ def finish(work, out):
     for name, i in meta['records']:
         l = struct.unpack_from('<I', b, o)[0]; o += 4
         if not l: raise ValueError(f'{name}: shader {i} was not decoded')
-        dec[(name, i)] = b[o:o + l]; o += l
+        dec[(name, i)] = memoryview(b)[o:o + l]; o += l
     os.makedirs(out, exist_ok=True)
     for x in meta['archives']:
         # PEANUTS begin: the job already wrote decoded LZ4 and IoStore archives in the final layout.

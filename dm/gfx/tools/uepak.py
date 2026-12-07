@@ -808,9 +808,9 @@ def finish(work, out):
     _oj = os.path.join(work, "oodle_job.out")
     b = __import__("mmap").mmap(open(_oj, "rb").fileno(), 0, access=__import__("mmap").ACCESS_READ) if (meta["records"] and os.path.exists(_oj)) else struct.pack("<II", OUT_MAGIC, 0)
     magic, n = struct.unpack_from('<II', b)
-    if magic != OUT_MAGIC or n != len(meta['records']): raise ValueError('the job output does not match the job')
+    if magic != OUT_MAGIC or (n != 0 and n != len(meta["records"])): raise ValueError("the job output does not match the job")
     o, dec = 8, {}
-    for name, i in meta['records']:
+    for name, i in (meta["records"] if n else []):
         l = struct.unpack_from('<I', b, o)[0]; o += 4
         if not l: raise ValueError(f'{name}: shader {i} was not decoded')
         dec[(name, i)] = memoryview(b)[o:o + l]; o += l

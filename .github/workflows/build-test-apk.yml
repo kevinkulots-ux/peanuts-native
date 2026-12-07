@@ -24,16 +24,10 @@ jobs:
         run: |
           export ANDROID_NDK_ROOT="${ANDROID_NDK_LATEST_HOME:-$ANDROID_HOME/ndk/$(ls $ANDROID_HOME/ndk | tail -n 1)}"
           zsh android/ondevice/build.sh /tmp/ondevice all
-          NDK_BIN="$ANDROID_NDK_ROOT/toolchains/llvm/prebuilt/linux-x86_64/bin"
-          "$NDK_BIN/aarch64-linux-android33-clang" -O2 -Wall -fPIC -shared \
-            -I/tmp/ondevice/py/prefix/include/python3.14 \
-            -L/tmp/ondevice/py/prefix/lib -lpython3.14 \
-            dm/peanuts/pack_worker/nxyaz0.c \
-            -o /tmp/ondevice/stage/python/lib/python3.14/lib-dynload/_nxyaz0.cpython-314-aarch64-linux-android.so
-          "$NDK_BIN/llvm-strip" --strip-debug /tmp/ondevice/stage/python/lib/python3.14/lib-dynload/_nxyaz0.cpython-314-aarch64-linux-android.so
+          bash dm/peanuts/pack_worker/build.sh /tmp/ondevice/stage
       - name: Build Peanuts APK
         working-directory: android/app
-        run: gradle assembleDebug -PnxApp=peanuts -PnxAppId=peanutssw5 -PnxLabel="Peanuts SW5" -PnxVersion=0.1.10-custom -PnxVersionCode=1014 -PnxPackStage=/tmp/ondevice/stage --no-daemon
+        run: gradle assembleDebug -PnxApp=peanuts -PnxAppId=peanutssw5 -PnxLabel="Peanuts SW5" -PnxVersion=0.1.11-custom -PnxVersionCode=1014 -PnxPackStage=/tmp/ondevice/stage --no-daemon
       - name: Upload APK
         uses: actions/upload-artifact@v4
         with:

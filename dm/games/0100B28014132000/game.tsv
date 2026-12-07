@@ -34,7 +34,7 @@ tex_flush_upload	on
 fps_target	60
 fps_hold	on
 fps_limit	60
-fps_limit_min	60
+fps_limit_min	30
 fps_nodes	60
 vconv_range	on
 sb_gw	on

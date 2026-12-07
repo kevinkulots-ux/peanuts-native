@@ -8,6 +8,7 @@ program_id	0100B28014132000
 name	SAMURAI WARRIORS 5
 ipa	SamuraiWarriors5.ipa
 app_category	public.app-category.action-games
+pad_layout	full
 
 # --- Versions ---
 build	v196608	1.03	main=810cba3d7db83ec0c83c04a950f8190a	subsdk1=c68642470498a189e65f3f745db5b502	sdk=bbc88074cd99a89dda01ee7be4691612
@@ -16,23 +17,25 @@ shader_versions	v196608
 
 # --- Files ---
 modules	main subsdk1 sdk
-romfs_marker	asset/FieldEditor4.rdb
-zip_store	.bin:.idx:.rdb:.file:.webm:.metallib
+romfs_marker	asset/MaterialEditor.rdb.bin
+zip_store	.bin:.bin1:.bin2:.bin3:.file:.rdb:.webm:.metallib
 
 # --- Memory ---
 mem_reserve	0x440000000
 mem_alias	0x308000000
 mem_stack	0x28000000
 app_pool	0x100000000
-mem_used	0x48000000
+mem_used	0x4800000
 
+# --- Textures ---
+tex_flush_upload	on
+
+# --- Presentation ---
+fps_target	60
+fps_hold	off
 fps_limit	60
 fps_limit_min	20
 fps_nodes	20,30,40,45,60
-fps_hold	off
-tex_flush_upload	on
-
-fps_target	60
 vconv_range	on
 sb_gw	on
 

@@ -805,7 +805,8 @@ def job(romfs, main_nso, work, decode=None, pak_decode=None):   # PEANUTS: pak_d
 def finish(work, out):
     """The decoded archives into out, from <work>/oodle.job.out (the host's results, in job order)"""
     meta = json.load(open(os.path.join(work, 'job.json')))
-    b = __import__("mmap").mmap(open(os.path.join(work, "oodle_job.out"), "rb").fileno(), 0, access=__import__("mmap").ACCESS_READ) if meta["records"] else struct.pack("<II", OUT_MAGIC, 0)
+    _oj = os.path.join(work, "oodle_job.out")
+    b = __import__("mmap").mmap(open(_oj, "rb").fileno(), 0, access=__import__("mmap").ACCESS_READ) if (meta["records"] and os.path.exists(_oj)) else struct.pack("<II", OUT_MAGIC, 0)
     magic, n = struct.unpack_from('<II', b)
     if magic != OUT_MAGIC or n != len(meta['records']): raise ValueError('the job output does not match the job')
     o, dec = 8, {}

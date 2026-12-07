@@ -372,7 +372,7 @@ _g = dmsh_chain.read_stamp(out).get('game')
 if _g and _g != GAME.id: sys.exit(f'[RED] {out} holds the shader library of game {_g}, not {GAME.id}: give each game its own output directory')
 
 MAP = str(GAME.table('shader_map.tsv')); pc_of, loc = {}, {}
-for ln in open(MAP):
+for ln in (open(MAP) if os.path.exists(MAP) else ()):
     c = ln.rstrip('\n').split('\t')
     if len(c) > 4 and c[0].endswith('.bin'): pc_of.setdefault(c[3], c[4]); loc.setdefault(c[3], (c[0], int(c[1])))
 PAIRS = NS['load_pairs'](GAME, dm_dir)

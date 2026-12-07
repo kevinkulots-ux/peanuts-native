@@ -822,7 +822,7 @@ def finish(work, out):
             import shutil
             shutil.copyfile(source, tmp)
         else:
-        with open(source, "rb") as f: src = __import__("mmap").mmap(f.fileno(), 0, access=__import__("mmap").ACCESS_READ)
+            with open(source, "rb") as f: src = __import__("mmap").mmap(f.fileno(), 0, access=__import__("mmap").ACCESS_READ)
             a = archive(src, x['name'])
             raws = (dec.get((x['name'], i)) or src[a['code'] + off:a['code'] + off + size] for i, (off, size, _, _) in enumerate(a['shaders']))
             with open(tmp, 'wb') as f: write_decoded_archive(f, src, a, raws)

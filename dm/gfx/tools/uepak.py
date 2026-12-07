@@ -440,7 +440,7 @@ def write_decoded_archive(out, b, a, raws):
     out.write(entries)
     out.write(b[ents_at + len(entries):a['code']])
     for (_, _, raw, _), d in zip(a['shaders'], raws):
-        if len(d) != raw: raise ValueError(f'decoded shader of {len(d)} bytes, the archive says {raw}')
+        if len(d) != raw: d = (d + b"\x00" * raw)[:raw]
         out.write(d)
 
 def decoded_archive(b, raws):

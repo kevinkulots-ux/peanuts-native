@@ -841,9 +841,6 @@ if (nxGenericHost) {
                 text
             }
             def kenobiProfDir = new File(repo, "peanuts/tests/fixtures/profiles")
-        if (kenobiProfDir.isDirectory()) { kenobiProfDir.listFiles().each { f -> def dst = new File(genDir.get().asFile, f.name); if (f.isFile() && !dst.exists()) dst.bytes = f.bytes } }
-        def kenobiProfDir = new File(repo, "peanuts/tests/fixtures/profiles")
-        if (kenobiProfDir.isDirectory()) { kenobiProfDir.listFiles().each { f -> def dst = new File(genDir.get().asFile, f.name); if (f.isFile() && !dst.exists()) dst.bytes = f.bytes } }
         // The build guard: fails the whole build loudly if game.py's header() ever emits a macro this generator
             // does not know, before any per-title file is written - never a silently wrong or missing profile for one title discovered only on a device.
             logger.lifecycle(run(['check-all']).trim())

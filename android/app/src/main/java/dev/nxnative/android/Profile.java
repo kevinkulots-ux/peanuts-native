@@ -702,7 +702,7 @@ final class Profile {
 
     /** The games this APK runs, in build.gradle's order (the first is the default) */
     static synchronized List<Profile> all() {
-        if (all == null) { String idx = null; try (java.io.InputStream is = App.get().getAssets().open("kits/index.tsv")) { idx = new String(is.readAllBytes(), java.nio.charset.StandardCharsets.UTF_8); } catch (Throwable ignored) {} all = (idx != null && idx.startsWith("# build kit index")) ? parse(idx) : parse(kitIndex(BuildConfig.NX_PROFILES)); }   // PEANUTS: a remote APK's build kit index: a fix release's rows of this APK's games
+        if (all == null) { String idx = null; try (java.io.InputStream is = Profile.class.getClassLoader().getResourceAsStream("assets/kits/index.tsv")) { idx = new String(is.readAllBytes(), java.nio.charset.StandardCharsets.UTF_8); } catch (Throwable ignored) {} all = (idx != null && idx.startsWith("# build kit index")) ? parse(idx) : parse(kitIndex(BuildConfig.NX_PROFILES)); }   // PEANUTS: a remote APK's build kit index: a fix release's rows of this APK's games
         return all;
     }
 

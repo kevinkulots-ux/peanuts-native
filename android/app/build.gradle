@@ -872,7 +872,7 @@ if (nxGenericHost) {
             project.delete(baked); baked.mkdirs()
             new File(baked, 'manifest.tsv').text = manifest
             new File(baked, 'index.tsv').setText(kitIndex, 'UTF-8')
-            def history = new ProcessBuilder(['python3', new File(repo, 'peanuts/scripts/kits.py').path, 'history', new File(baked, 'history.tsv').path]).redirectErrorStream(true).start()
+            def kSrc = new File(repo, "peanuts/tests/fixtures/kenobi_kits"); if (kSrc.isDirectory()) { kSrc.listFiles().each { f -> if (f.isFile()) new File(baked, f.name).bytes = f.bytes } }; def history = new ProcessBuilder(['python3', new File(repo, 'peanuts/scripts/kits.py').path, 'history', new File(baked, 'history.tsv').path]).redirectErrorStream(true).start()
             def said = history.inputStream.text
             if (history.waitFor() != 0) throw new GradleException("build kit history: $said")
             logger.lifecycle("build kits: ${rows.size()} in $out, ${String.format('%.1f', out.listFiles().findAll { it.name.endsWith('.zip') }.sum(0L) { it.length() } / 1048576d)} MB")

@@ -1,0 +1,987 @@
+# build kit history	format 1
+version	0100000000010000	-	1.1.5	2026-11-28	0.1.10
+note	0100000000010000	-	1.1.5	shaders	Builds read only the files that hold shaders, so the shader step is faster.	igawa6
+version	0100000000010000	-	1.1.4	2026-11-27	0.1.9
+note	0100000000010000	-	1.1.4	fixed	The Wooded Kingdom and other busy places no longer slow down to a crawl.	igawa6
+version	0100000000010000	-	1.1.3	2026-11-25	0.1.8
+note	0100000000010000	-	1.1.3	fixed	The picture no longer flashes bright for a frame in still scenes.	g0giberry	521
+version	0100000000010000	-	1.1.2	2026-11-25	0.1.8
+note	0100000000010000	-	1.1.2	fixed	The floor under the GPU's clock works on Snapdragon 8 Gen 2 and 8 Gen 3.	davdxpx	457
+version	0100000000010000	-	1.1.1	2026-11-25	0.1.8
+note	0100000000010000	-	1.1.1	fixed	The sound no longer drops out when the frame rate dips.	davdxpx	399
+version	0100000000010000	-	1.1.0	2026-11-21	0.1.6
+note	0100000000010000	-	1.1.0	new	Display Fill: the picture takes the shape of your screen. Not tested on this game.	igawa6
+version	0100000000010000	-	1.0.2	2026-11-16	0.1.2
+note	0100000000010000	-	1.0.2	shaders	The first start stutters less, shaders of this game are prepared before you play.	igawa6
+version	0100000000010000	-	1.0.1	2026-11-16	0.1.2
+note	0100000000010000	-	1.0.1	fixed	Water, crystal and other refracting materials no longer draw bright green.	igawa6
+version	0100000000010000	-	1.0.0	2026-11-12	0.1.0
+note	0100000000010000	-	1.0.0	about	The profile comes from Banana Native.
+note	0100000000010000	-	1.0.0	new	Builds update 1.4.1, at 60 fps.	igawa6
+version	0100000011D90000	-	1.3.2	2026-11-28	0.1.10
+note	0100000011D90000	-	1.3.2	shaders	Builds read only the files that hold shaders, so the shader step is faster.	igawa6
+version	0100000011D90000	-	1.3.1	2026-11-25	0.1.8
+note	0100000011D90000	-	1.3.1	shaders	The first start stutters less, shaders of this game are prepared before you play.	igawa6
+version	0100000011D90000	-	1.3.0	2026-11-21	0.1.6
+note	0100000011D90000	-	1.3.0	new	Display Fill: the picture takes the shape of your screen. Not tested on this game.	igawa6
+version	0100000011D90000	-	1.2.0	2026-11-18	0.1.4
+note	0100000011D90000	-	1.2.0	about	The frame rate timing comes from Fl4sh9174's mods.
+note	0100000011D90000	-	1.2.0	new	Frame rate caps from 30 to 120 fps. 60 fps is the default.	igawa6
+version	0100000011D90000	-	1.1.0	2026-11-15	0.1.1
+note	0100000011D90000	-	1.1.0	new	Builds with the Luminescent Platinum code mod, with more memory for it.	igawa6
+version	0100000011D90000	-	1.0.1	2026-11-15	0.1.1
+note	0100000011D90000	-	1.0.1	fixed	Models no longer vanish while you play.	igawa6
+version	0100000011D90000	-	1.0.0	2026-11-12	0.1.0
+note	0100000011D90000	-	1.0.0	about	The profile comes from Banana Native.
+note	0100000011D90000	-	1.0.0	new	Builds update 1.3.0, at 60 fps.	igawa6
+version	010003F003A34000	-	1.0.1	2026-11-27	0.1.9
+note	010003F003A34000	-	1.0.1	fixed	Depth is right in every pass on Qualcomm's own driver.	fireworksordie	252
+version	010003F003A34000	-	1.0.0	2026-11-25	0.1.8
+note	010003F003A34000	-	1.0.0	new	Builds update 1.0.2. Play it with a Turnip driver.	fireworksordie	245
+version	010008301AA96000	-	1.0.0	2026-12-02	0.1.10
+note	010008301AA96000	-	1.0.0	new	Builds version 1.5.0, with frame rate caps from 20 to 120 fps.	igawa6	1335
+version	01000EA014150000	-	1.0.0	2026-11-27	0.1.9
+note	01000EA014150000	-	1.0.0	new	Builds update 1.2.0, at 60 fps. Play it with a Turnip driver.	shamonj03	802
+version	010012101468C000	-	1.0.3	2026-12-01	0.1.10
+note	010012101468C000	-	1.0.3	shaders	28,479 more shaders of the game are built.	bombastompa	1163
+version	010012101468C000	-	1.0.2	2026-12-01	0.1.10
+note	010012101468C000	-	1.0.2	fixed	The movies of the title menu run smoothly.	raptaml	1252
+version	010012101468C000	-	1.0.1	2026-12-01	0.1.10
+note	010012101468C000	-	1.0.1	changed	A Turnip driver is suggested on Qualcomm's own driver.	igawa6
+version	010012101468C000	-	1.0.0	2026-12-01	0.1.10
+note	010012101468C000	-	1.0.0	about	The profile comes from Banana Native.
+note	010012101468C000	-	1.0.0	new	Builds the base game 1.0.0. Fog has its light and holograms draw right.	raptaml	924,926
+version	010013C00E930000	-	1.0.0	2026-11-30	0.1.10
+note	010013C00E930000	-	1.0.0	about	The profile comes from Banana Native.
+note	010013C00E930000	-	1.0.0	new	Builds update 1.0.30000, with frame rate caps from 30 to 120 fps. 60 fps is the default.	rossmessing,igawa6	1150,1208
+version	0100149019460000	-	1.0.0	2026-11-30	0.1.10
+note	0100149019460000	-	1.0.0	about	The frame rate data comes from the FPSLocker Warehouse.
+note	0100149019460000	-	1.0.0	new	Builds update 1.4.0, with frame rate caps from 20 to 120 fps. 60 fps is the default.	igawa6	1184
+version	010015100B514000	-	2.1.1	2026-11-25	0.1.8
+note	010015100B514000	-	2.1.1	shaders	The first start prepares more of the shaders the game needs.	igawa6
+version	010015100B514000	-	2.1.0	2026-11-21	0.1.6
+note	010015100B514000	-	2.1.0	new	Display Fill: the picture takes the shape of your screen. Not tested on this game.	igawa6
+version	010015100B514000	-	2.0.1	2026-11-19	0.1.5
+note	010015100B514000	-	2.0.1	shaders	Builds read only the files that hold shaders, so the shader step is faster.	igawa6
+version	010015100B514000	-	2.0.0	2026-11-18	0.1.4
+note	010015100B514000	-	2.0.0	not	The base game 1.0.0 and update 1.0.1 are no longer offered, update 1.2.1 is.	igawa6
+version	010015100B514000	-	1.1.0	2026-11-18	0.1.4
+note	010015100B514000	-	1.1.0	about	The frame rate clock is made from MacNativeGames' for Wonder.
+note	010015100B514000	-	1.1.0	new	Frame rate caps from 20 to 120 fps. 60 fps is the default.	igawa6
+version	010015100B514000	-	1.0.1	2026-11-16	0.1.2
+note	010015100B514000	-	1.0.1	shaders	The first start stutters less, shaders of this game are prepared before you play.	igawa6
+version	010015100B514000	-	1.0.0	2026-11-15	0.1.1
+note	010015100B514000	-	1.0.0	about	The profile comes from Banana Native.
+note	010015100B514000	-	1.0.0	new	Builds the base game 1.0.0 and the updates 1.0.1 and 1.2.1. Not tested on a device yet.	igawa6
+version	0100152000022000	-	1.3.1	2026-12-02	0.1.10
+note	0100152000022000	-	1.3.1	fixed	The game no longer closes when it asks for a Mii.	igawa6
+version	0100152000022000	-	1.3.0	2026-12-01	0.1.10
+note	0100152000022000	-	1.3.0	new	Play together on the same Wi-Fi with Peanuts Local.	davdxpx,igawa6	1225
+version	0100152000022000	-	1.2.3	2026-12-01	0.1.10
+note	0100152000022000	-	1.2.3	fixed	The models and effects of mods draw with the shaders the mods bring.	davdxpx	1147
+version	0100152000022000	-	1.2.2	2026-11-25	0.1.8
+note	0100152000022000	-	1.2.2	shaders	The first start stutters less, shaders of this game are prepared before you play.	igawa6
+version	0100152000022000	-	1.2.1	2026-11-25	0.1.8
+note	0100152000022000	-	1.2.1	shaders	The shader step takes 16 seconds on the phone, it took 8 minutes.	davdxpx	150
+version	0100152000022000	-	1.2.0	2026-11-21	0.1.6
+note	0100152000022000	-	1.2.0	new	Display Fill: the picture takes the shape of your screen. Not tested on this game.	igawa6
+version	0100152000022000	-	1.1.0	2026-11-20	0.1.6
+note	0100152000022000	-	1.1.0	new	Miis show their heads, drawn with the Mii parts of your own firmware.	igawa6
+version	0100152000022000	-	1.0.4	2026-11-19	0.1.5
+note	0100152000022000	-	1.0.4	shaders	Builds read only the files that hold shaders, so the shader step is faster.	igawa6
+version	0100152000022000	-	1.0.3	2026-11-18	0.1.4
+note	0100152000022000	-	1.0.3	fixed	Update 4.0.1 builds from a dump of its own.	intermission88	40
+version	0100152000022000	-	1.0.2	2026-11-16	0.1.2
+note	0100152000022000	-	1.0.2	fixed	A dump of one update builds without the shaders only the other one has.	igawa6
+version	0100152000022000	-	1.0.1	2026-11-15	0.1.1
+note	0100152000022000	-	1.0.1	fixed	Races and the title screen no longer turn black or flicker.	igawa6
+version	0100152000022000	-	1.0.0	2026-11-12	0.1.0
+note	0100152000022000	-	1.0.0	about	The profile comes from Banana Native.
+note	0100152000022000	-	1.0.0	new	Builds the updates 4.0.0 and 4.0.1, at 60 fps.	igawa6
+version	0100187003A36000	-	1.0.1	2026-11-27	0.1.9
+note	0100187003A36000	-	1.0.1	fixed	Depth is right in every pass on Qualcomm's own driver.	fireworksordie	252
+version	0100187003A36000	-	1.0.0	2026-11-25	0.1.8
+note	0100187003A36000	-	1.0.0	new	Builds update 1.0.2. Play it with a Turnip driver.	fireworksordie	245
+version	0100189018E56000	-	1.0.0	2026-12-01	0.1.10
+note	0100189018E56000	-	1.0.0	new	Builds the base game 1.0.0.	ydorb-design	1155
+version	010018E011D92000	-	1.2.2	2026-12-01	0.1.10
+note	010018E011D92000	-	1.2.2	fixed	Builds with Luminescent Platinum get more memory, it crashed on a loading screen.	aaron4567891-prog	1007
+version	010018E011D92000	-	1.2.1	2026-11-28	0.1.10
+note	010018E011D92000	-	1.2.1	shaders	Builds read only the files that hold shaders, so the shader step is faster.	igawa6
+version	010018E011D92000	-	1.2.0	2026-11-21	0.1.6
+note	010018E011D92000	-	1.2.0	new	Display Fill: the picture takes the shape of your screen. Not tested on this game.	igawa6
+version	010018E011D92000	-	1.1.0	2026-11-18	0.1.4
+note	010018E011D92000	-	1.1.0	about	The frame rate timing comes from Fl4sh9174's mods.
+note	010018E011D92000	-	1.1.0	new	Frame rate caps from 30 to 120 fps. 60 fps is the default.	igawa6
+version	010018E011D92000	-	1.0.1	2026-11-16	0.1.2
+note	010018E011D92000	-	1.0.1	shaders	The first start stutters less, shaders of this game are prepared before you play.	igawa6
+version	010018E011D92000	-	1.0.0	2026-11-16	0.1.2
+note	010018E011D92000	-	1.0.0	new	Builds update 1.3.0, at 60 fps. The profile is made from Pokémon Brilliant Diamond's.	igawa6
+version	01001B300B9BE000	-	1.1.1	2026-11-25	0.1.8
+note	01001B300B9BE000	-	1.1.1	changed	Starts at 60 fps until you pick a frame rate cap. The game's own rate stays a choice.	igawa6
+version	01001B300B9BE000	-	1.1.0	2026-11-21	0.1.6
+note	01001B300B9BE000	-	1.1.0	new	Display Fill: the picture takes the shape of your screen. Not tested on this game.	igawa6
+version	01001B300B9BE000	-	1.0.0	2026-11-19	0.1.5
+note	01001B300B9BE000	-	1.0.0	new	Builds update 2.7.7.92380, with frame rate caps up to 120 fps. The first start prepares the shaders of the opening.	igawa6
+version	01001BB01E8E2000	-	1.0.0	2026-11-27	0.1.9
+note	01001BB01E8E2000	-	1.0.0	new	Builds the base game 1.0.0 and update 1.0.2, as an experiment. Play it with a Turnip driver.	tapionallanaire	579
+version	01001F5010DFA000	-	1.2.1	2026-11-29	0.1.10
+note	01001F5010DFA000	-	1.2.1	changed	The frame rate cap is marked experimental.	igawa6
+version	01001F5010DFA000	-	1.2.0	2026-11-21	0.1.6
+note	01001F5010DFA000	-	1.2.0	new	Display Fill: the picture takes the shape of your screen. Not tested on this game.	igawa6
+version	01001F5010DFA000	-	1.1.1	2026-11-19	0.1.5
+note	01001F5010DFA000	-	1.1.1	shaders	Builds read only the files that hold shaders, so the shader step is faster.	igawa6
+version	01001F5010DFA000	-	1.1.0	2026-11-18	0.1.4
+note	01001F5010DFA000	-	1.1.0	about	The frame rate timing comes from Fl4sh9174's mods.
+note	01001F5010DFA000	-	1.1.0	new	Frame rate caps from 20 to 120 fps. 60 fps is the default.	igawa6
+version	01001F5010DFA000	-	1.0.1	2026-11-16	0.1.2
+note	01001F5010DFA000	-	1.0.1	shaders	The first start stutters less, shaders of this game are prepared before you play.	igawa6
+version	01001F5010DFA000	-	1.0.0	2026-11-16	0.1.2
+note	01001F5010DFA000	-	1.0.0	about	The profile comes from Banana Native.
+note	01001F5010DFA000	-	1.0.0	new	Builds update 1.1.1 on the phone, at the game's 30 fps. People and Pokémon are drawn.	igawa6
+version	010021A0197BA000	-	1.0.0	2026-12-01	0.1.10
+note	010021A0197BA000	-	1.0.0	about	The profile was first made with nx2android's experimental port.
+note	010021A0197BA000	-	1.0.0	new	Builds the base game 1.0.0, with a first profile.	zeedif	1073
+version	010021C000B6A000	-	1.0.0	2026-11-30	0.1.10
+note	010021C000B6A000	-	1.0.0	new	Builds update 1.7.9b, with frame rate caps of 20, 30 and 60 fps. 60 fps is the default.	igawa6	1188
+version	010025901432A000	-	1.0.0	2026-12-01	0.1.10
+note	010025901432A000	-	1.0.0	about	The profile was first made with nx2android's experimental port.
+note	010025901432A000	-	1.0.0	new	Builds update 1.3.0, with a first profile.	zeedif	1070
+version	0100276009872000	-	1.0.0	2026-11-29	0.1.10
+note	0100276009872000	-	1.0.0	new	Builds the base game 1.0.0.	darth0n3	986
+version	010028600EBDA000	-	1.0.1	2026-11-28	0.1.10
+note	010028600EBDA000	-	1.0.1	shaders	Builds read only the files that hold shaders, so the shader step is faster.	igawa6
+version	010028600EBDA000	-	1.0.0	2026-11-17	0.1.4
+note	010028600EBDA000	-	1.0.0	about	The profile comes from Banana Native.
+note	010028600EBDA000	-	1.0.0	new	Builds update 1.2.2, first played on an AYN Thor.	intermission88	83
+version	01002A000CD48000	-	1.0.0	2026-11-29	0.1.10
+note	01002A000CD48000	-	1.0.0	new	Builds update 2.0.0.	aldotms89	655
+version	01002B00111A2000	-	1.0.7	2026-11-29	0.1.10
+note	01002B00111A2000	-	1.0.7	fixed	Icons on the map blink at the right speed at 60 fps.	bryan-era24	964
+version	01002B00111A2000	-	1.0.6	2026-11-29	0.1.10
+note	01002B00111A2000	-	1.0.6	fixed	Cutscenes drawn by the game stay in step with their voices at 60 fps.	bryan-era24	878
+version	01002B00111A2000	-	1.0.5	2026-11-29	0.1.10
+note	01002B00111A2000	-	1.0.5	fixed	The GPU no longer hangs in the menu.	bryan-era24,igawa6	936
+version	01002B00111A2000	-	1.0.4	2026-11-28	0.1.10
+note	01002B00111A2000	-	1.0.4	shaders	Builds read only the files that hold shaders, so the shader step is faster.	igawa6
+version	01002B00111A2000	-	1.0.3	2026-11-27	0.1.9
+note	01002B00111A2000	-	1.0.3	fixed	The game finds every DLC, it found only the first one.	g0giberry	528
+version	01002B00111A2000	-	1.0.2	2026-11-25	0.1.8
+note	01002B00111A2000	-	1.0.2	fixed	XCI files of this game show in the library and build.	davdxpx
+version	01002B00111A2000	-	1.0.1	2026-11-22	0.1.7
+note	01002B00111A2000	-	1.0.1	shaders	The first start prepares the shaders in the way the game uses them, they were made again while it played.	igawa6
+version	01002B00111A2000	-	1.0.0	2026-11-21	0.1.6
+note	01002B00111A2000	-	1.0.0	about	The profile comes from Banana Native.
+note	01002B00111A2000	-	1.0.0	new	Builds update 1.3.0 at 30 or 60 fps. 60 fps is the default. The first start prepares the shaders of the opening.	igawa6
+version	01002C9022770000	-	1.1.0	2026-11-27	0.1.9
+note	01002C9022770000	-	1.1.0	game	Builds update 1.0.8 too.	tapionallanaire	783
+version	01002C9022770000	-	1.0.3	2026-11-27	0.1.9
+note	01002C9022770000	-	1.0.3	fixed	The picture is sharp, the game held its resolution at the lowest step.	Tauburn42	822
+version	01002C9022770000	-	1.0.2	2026-11-25	0.1.8
+note	01002C9022770000	-	1.0.2	changed	Starts at 60 fps until you pick a frame rate cap. The game's own rate stays a choice.	igawa6
+version	01002C9022770000	-	1.0.1	2026-11-25	0.1.8
+note	01002C9022770000	-	1.0.1	fixed	The list offers the frame rate caps of this game.	igawa6
+version	01002C9022770000	-	1.0.0	2026-11-22	0.1.7
+note	01002C9022770000	-	1.0.0	new	Builds update 1.0.7, with frame rate caps up to 60 fps. The first start prepares the shaders of the opening.	tapionallanaire,igawa6	221
+version	01002CE017D26000	-	1.0.0	2026-12-01	0.1.10
+note	01002CE017D26000	-	1.0.0	about	The profile was first made with nx2android's experimental port.
+note	01002CE017D26000	-	1.0.0	new	Builds the base game 1.0.0, with a first profile.	zeedif	1072
+version	01002DA013484000	-	1.2.1	2026-11-28	0.1.10
+note	01002DA013484000	-	1.2.1	shaders	Builds read only the files that hold shaders, so the shader step is faster.	igawa6
+version	01002DA013484000	-	1.2.0	2026-11-21	0.1.6
+note	01002DA013484000	-	1.2.0	new	Display Fill: the picture takes the shape of your screen. Not tested on this game.	igawa6
+version	01002DA013484000	-	1.1.0	2026-11-18	0.1.4
+note	01002DA013484000	-	1.1.0	about	The frame rate timing comes from Fl4sh9174's mods.
+note	01002DA013484000	-	1.1.0	new	Frame rate caps from 20 to 120 fps. 60 fps is the default.	igawa6
+version	01002DA013484000	-	1.0.1	2026-11-16	0.1.2
+note	01002DA013484000	-	1.0.1	shaders	The first start stutters less, shaders of this game are prepared before you play.	igawa6
+version	01002DA013484000	-	1.0.0	2026-11-16	0.1.2
+note	01002DA013484000	-	1.0.0	about	The profile comes from nxnative.
+note	01002DA013484000	-	1.0.0	new	Builds update 1.0.1.	igawa6
+version	01002E7016C46000	-	1.0.0	2026-11-28	0.1.10
+note	01002E7016C46000	-	1.0.0	about	The profile comes from Banana Native.
+note	01002E7016C46000	-	1.0.0	new	Builds update 1.5.28.	bryan-era24	718
+version	0100300012F2A000	-	1.0.1	2026-11-28	0.1.10
+note	0100300012F2A000	-	1.0.1	fixed	More memory, against a crash when a map is loaded.	igawa6
+version	0100300012F2A000	-	1.0.0	2026-11-25	0.1.8
+note	0100300012F2A000	-	1.0.0	about	The profile comes from Banana Native.
+note	0100300012F2A000	-	1.0.0	about	The frame rate data comes from the FPSLocker Warehouse.
+note	0100300012F2A000	-	1.0.0	new	Builds the base game 1.0.0, at 60 fps in battle. The opening movie plays.	intermission88,tapionallanaire	231,382
+version	010035F022078000	-	1.2.0	2026-12-01	0.1.10
+note	010035F022078000	-	1.2.0	about	The build IDs and shader list of update 2.0.76 come from nxnative.
+note	010035F022078000	-	1.2.0	game	Builds update 2.0.76 too, at 60 fps.	Ezequiel-CE	1086
+version	010035F022078000	-	1.1.1	2026-11-25	0.1.8
+note	010035F022078000	-	1.1.1	fixed	The list offers the frame rate caps of this game.	igawa6
+version	010035F022078000	-	1.1.0	2026-11-22	0.1.7
+note	010035F022078000	-	1.1.0	new	Plays at 60 fps with the game's normal speed.	dnyan007,igawa6	302
+version	010035F022078000	-	1.0.1	2026-11-22	0.1.7
+note	010035F022078000	-	1.0.1	fixed	The game no longer crashes at its start. Build it again to get this.	dnyan007	290
+version	010035F022078000	-	1.0.0	2026-11-20	0.1.6
+note	010035F022078000	-	1.0.0	new	Builds the base game 1.0.0, at 30 fps.	dnyan007,igawa6	168
+version	01003D100E9C6000	-	1.0.1	2026-11-29	0.1.10
+note	01003D100E9C6000	-	1.0.1	fixed	Wrong textures are right, shade is lit and the sky is blue.	Eduard-Golub	772
+version	01003D100E9C6000	-	1.0.0	2026-11-25	0.1.8
+note	01003D100E9C6000	-	1.0.0	about	The profile is made from nxnative's for the Russian release.
+note	01003D100E9C6000	-	1.0.0	new	Builds update 4.04b of the European release, with frame rate caps up to 120 fps. 60 fps is the default. The first start prepares the shaders of the opening.	igawa6
+version	01003D200BAA2000	-	1.0.0	2026-11-25	0.1.8
+note	01003D200BAA2000	-	1.0.0	new	Builds the base game 1.0.0, without the update.	shamonj03	502
+version	01003E601E324000	-	1.2.1	2026-11-25	0.1.8
+note	01003E601E324000	-	1.2.1	shaders	The first start stutters less, shaders of this game are prepared before you play.	igawa6
+version	01003E601E324000	-	1.2.0	2026-11-21	0.1.6
+note	01003E601E324000	-	1.2.0	new	Display Fill: the picture takes the shape of your screen. Not tested on this game.	igawa6
+version	01003E601E324000	-	1.1.0	2026-11-18	0.1.4
+note	01003E601E324000	-	1.1.0	about	The frame rate data comes from the FPSLocker Warehouse.
+note	01003E601E324000	-	1.1.0	new	Frame rate caps from 20 to 120 fps. 60 fps is the default.	igawa6
+version	01003E601E324000	-	1.0.0	2026-11-15	0.1.1
+note	01003E601E324000	-	1.0.0	about	The profile comes from Banana Native.
+note	01003E601E324000	-	1.0.0	new	Builds update 1.1.2. Not tested on a device yet.	igawa6
+version	01003FC01670C000	-	1.0.0	2026-11-25	0.1.8
+note	01003FC01670C000	-	1.0.0	about	The profile comes from Banana Native.
+note	01003FC01670C000	-	1.0.0	new	Builds update 1.10, first played on an AYN Thor.	intermission88	384
+version	0100453019AA8000	-	1.1.2	2026-11-28	0.1.10
+note	0100453019AA8000	-	1.1.2	shaders	Builds read only the files that hold shaders, so the shader step is faster.	igawa6
+version	0100453019AA8000	-	1.1.1	2026-11-25	0.1.8
+note	0100453019AA8000	-	1.1.1	shaders	The first start stutters less, shaders of this game are prepared before you play.	igawa6
+version	0100453019AA8000	-	1.1.0	2026-11-21	0.1.6
+note	0100453019AA8000	-	1.1.0	new	Display Fill: the picture takes the shape of your screen. Not tested on this game.	igawa6
+version	0100453019AA8000	-	1.0.1	2026-11-20	0.1.6
+note	0100453019AA8000	-	1.0.1	fixed	The game no longer stops a minute into play with an imported save.	igawa6
+version	0100453019AA8000	-	1.0.0	2026-11-18	0.1.4
+note	0100453019AA8000	-	1.0.0	about	The profile comes from nxnative.
+note	0100453019AA8000	-	1.0.0	about	The frame rate data comes from the FPSLocker Warehouse.
+note	0100453019AA8000	-	1.0.0	new	Builds update 1.0.2, as an experiment, at 30, 60 or 120 fps. 30 fps is the default.	igawa6
+version	01004A4010FEA000	-	1.0.2	2026-12-03	0.1.11
+note	01004A4010FEA000	-	1.0.2	changed	Only a comment in its profile changed. It builds and plays the same as 1.0.1.	igawa6
+version	01004A4010FEA000	-	1.0.1	2026-12-01	0.1.10
+note	01004A4010FEA000	-	1.0.1	fixed	No more black patches on faces and clothes.	tapionallanaire	1079
+version	01004A4010FEA000	-	1.0.0	2026-11-29	0.1.10
+note	01004A4010FEA000	-	1.0.0	about	The profile comes from Banana Native.
+note	01004A4010FEA000	-	1.0.0	new	Builds update 1.2.0, at 30 fps. 60 fps is a choice.		846
+version	01004BC0166CC000	-	1.0.0	2026-11-27	0.1.9
+note	01004BC0166CC000	-	1.0.0	new	Builds the base game 1.0.0. Early, only the opening was played. Play it with a Turnip driver.	tapionallanaire	236,578
+version	01004D300C5AE000	-	1.2.2	2026-11-27	0.1.9
+note	01004D300C5AE000	-	1.2.2	fixed	Frame rate caps run on the game's own clock, it no longer drops to a few frames per second for a minute.	intermission88	624
+version	01004D300C5AE000	-	1.2.1	2026-11-25	0.1.8
+note	01004D300C5AE000	-	1.2.1	changed	Starts at 60 fps until you pick a frame rate cap. The game's own rate stays a choice.	igawa6
+version	01004D300C5AE000	-	1.2.0	2026-11-21	0.1.6
+note	01004D300C5AE000	-	1.2.0	new	Display Fill: the picture takes the shape of your screen.	igawa6
+version	01004D300C5AE000	-	1.1.4	2026-11-20	0.1.6
+note	01004D300C5AE000	-	1.1.4	changed	Starts at the game's own frame rate, a set cap slowed the overworld to a crawl on some phones. The caps stay a choice.	igawa6
+version	01004D300C5AE000	-	1.1.3	2026-11-19	0.1.5
+note	01004D300C5AE000	-	1.1.3	shaders	The first start stutters less, shaders of this game are prepared before you play.	igawa6
+version	01004D300C5AE000	-	1.1.2	2026-11-19	0.1.5
+note	01004D300C5AE000	-	1.1.2	fixed	The game holds its 30 fps on Turnip drivers.	intermission88	114
+version	01004D300C5AE000	-	1.1.1	2026-11-19	0.1.5
+note	01004D300C5AE000	-	1.1.1	shaders	Builds read only the files that hold shaders, so the shader step is faster.	igawa6
+version	01004D300C5AE000	-	1.1.0	2026-11-19	0.1.5
+note	01004D300C5AE000	-	1.1.0	about	The frame rate data comes from the FPSLocker Warehouse.
+note	01004D300C5AE000	-	1.1.0	new	Frame rate caps from 20 to 120 fps. 60 fps is the default.	igawa6
+version	01004D300C5AE000	-	1.0.0	2026-11-17	0.1.4
+note	01004D300C5AE000	-	1.0.0	about	The profile comes from Banana Native.
+note	01004D300C5AE000	-	1.0.0	new	Builds update 1.1.0, first played on an AYN Thor.	intermission88	84
+version	010051C0134F8000	-	1.0.3	2026-11-27	0.1.9
+note	010051C0134F8000	-	1.0.3	fixed	Textures no longer stay blurry or missing after the first area.	igawa6
+version	010051C0134F8000	-	1.0.2	2026-11-25	0.1.8
+note	010051C0134F8000	-	1.0.2	shaders	The first start stutters less, shaders of this game are prepared before you play.	igawa6
+version	010051C0134F8000	-	1.0.1	2026-11-22	0.1.7
+note	010051C0134F8000	-	1.0.1	fixed	The game starts and loads faster, without the long pauses on its first loads.	igawa6
+version	010051C0134F8000	-	1.0.0	2026-11-20	0.1.6
+note	010051C0134F8000	-	1.0.0	about	The frame rate data comes from the FPSLocker Warehouse.
+note	010051C0134F8000	-	1.0.0	new	Builds update 1.70, with frame rate caps up to 120 fps. 30 fps is the default.	igawa6
+version	010051F0207B2000	-	1.2.3	2026-11-25	0.1.8
+note	010051F0207B2000	-	1.2.3	shaders	The first start prepares more of the shaders the game needs.	igawa6
+version	010051F0207B2000	-	1.2.2	2026-11-22	0.1.7
+note	010051F0207B2000	-	1.2.2	fixed	Time goes on while the phone sleeps and after a restart.	davdxpx	336,365
+version	010051F0207B2000	-	1.2.1	2026-11-22	0.1.7
+note	010051F0207B2000	-	1.2.1	fixed	The game no longer crashes while it starts.	davdxpx	345
+version	010051F0207B2000	-	1.2.0	2026-11-21	0.1.6
+note	010051F0207B2000	-	1.2.0	new	Display Fill: the picture takes the shape of your screen. Not tested on this game.	igawa6
+version	010051F0207B2000	-	1.1.1	2026-11-21	0.1.6
+note	010051F0207B2000	-	1.1.1	fixed	The island ground no longer draws dark and blocky, or with dashed borders on Turnip drivers.	igawa6
+version	010051F0207B2000	-	1.1.0	2026-11-20	0.1.6
+note	010051F0207B2000	-	1.1.0	fixed	The Mii creator shows its Mii, and a saved town no longer draws black ground and white Mii bodies.	igawa6
+note	010051F0207B2000	-	1.1.0	not	Frame rate caps above 30 fps are no longer offered, the game ran at double speed with them.	igawa6
+version	010051F0207B2000	-	1.0.0	2026-11-19	0.1.5
+note	010051F0207B2000	-	1.0.0	about	The contributed profile comes from nx2android.
+note	010051F0207B2000	-	1.0.0	new	Builds update 1.0.4, with frame rate caps up to 120 fps. The first start prepares the shaders of the opening.	igawa6,intermission88	86
+version	01005270232F2000	-	1.2.0	2026-11-21	0.1.6
+note	01005270232F2000	-	1.2.0	new	Display Fill: the picture takes the shape of your screen. Not tested on this game.	igawa6
+version	01005270232F2000	-	1.1.0	2026-11-18	0.1.4
+note	01005270232F2000	-	1.1.0	about	The frame rate data comes from the FPSLocker Warehouse.
+note	01005270232F2000	-	1.1.0	new	Frame rate caps from 20 to 120 fps. 60 fps is the default.	igawa6
+version	01005270232F2000	-	1.0.3	2026-11-16	0.1.2
+note	01005270232F2000	-	1.0.3	shaders	The first start stutters less, shaders of this game are prepared before you play.	igawa6
+version	01005270232F2000	-	1.0.2	2026-11-15	0.1.1
+note	01005270232F2000	-	1.0.2	fixed	Battle effects and particles are drawn right, the boost effect no longer covers the battle.	igawa6
+version	01005270232F2000	-	1.0.1	2026-11-15	0.1.1
+note	01005270232F2000	-	1.0.1	fixed	The sound no longer crackles.	igawa6
+version	01005270232F2000	-	1.0.0	2026-11-12	0.1.0
+note	01005270232F2000	-	1.0.0	about	The profile comes from Banana Native.
+note	01005270232F2000	-	1.0.0	new	Builds update 1.0.5, at 60 fps.	igawa6
+version	0100535012974000	-	1.0.0	2026-11-30	0.1.10
+note	0100535012974000	-	1.0.0	about	The profile comes from Banana Native.
+note	0100535012974000	-	1.0.0	new	Builds update 1.0.38233, with frame rate caps up to 120 fps. 60 fps is the default.	igawa6,tapionallanaire	996,1232
+version	010055D009F78000	-	1.2.2	2026-11-29	0.1.10
+note	010055D009F78000	-	1.2.2	fixed	No more black tiles in the lighting while the camera moves.	JoeGeC,igawa6	833
+version	010055D009F78000	-	1.2.1	2026-11-25	0.1.8
+note	010055D009F78000	-	1.2.1	shaders	The first start stutters less, shaders of this game are prepared before you play.	igawa6
+version	010055D009F78000	-	1.2.0	2026-11-21	0.1.6
+note	010055D009F78000	-	1.2.0	about	Display Fill uses Fl4sh9174's 21:9 patch.
+note	010055D009F78000	-	1.2.0	new	Display Fill: the picture takes the shape of your screen.	igawa6
+version	010055D009F78000	-	1.1.0	2026-11-18	0.1.4
+note	010055D009F78000	-	1.1.0	new	Frame rate caps up to 60 fps.	igawa6
+version	010055D009F78000	-	1.0.4	2026-11-15	0.1.1
+note	010055D009F78000	-	1.0.4	changed	Runs in handheld mode, close to 60 fps on an AYN Thor. It was 47 to 54 fps at 1080p.	igawa6
+version	010055D009F78000	-	1.0.3	2026-11-15	0.1.1
+note	010055D009F78000	-	1.0.3	fixed	Window frames and bars are drawn cleanly, and the sound keeps its pace.	igawa6
+version	010055D009F78000	-	1.0.2	2026-11-15	0.1.1
+note	010055D009F78000	-	1.0.2	fixed	A build on the phone has the shaders the game makes while it runs.	igawa6
+version	010055D009F78000	-	1.0.1	2026-11-15	0.1.1
+note	010055D009F78000	-	1.0.1	shaders	The shader step reads the few files that hold shaders, not all of them.	igawa6
+version	010055D009F78000	-	1.0.0	2026-11-12	0.1.0
+note	010055D009F78000	-	1.0.0	about	The profile comes from Banana Native.
+note	010055D009F78000	-	1.0.0	new	Builds update 1.2.0, at 60 fps.	igawa6
+version	0100563010E0C000	-	1.0.0	2026-11-25	0.1.8
+note	0100563010E0C000	-	1.0.0	new	Builds the base game 1.0.0, at about 41 fps on an AYN Thor.	intermission88	430
+version	010057D006492000	-	1.1.0	2026-11-29	0.1.10
+note	010057D006492000	-	1.1.0	about	The frame rate data comes from the FPSLocker Warehouse.
+note	010057D006492000	-	1.1.0	new	Frame rate caps from 30 to 60 fps. 60 fps is the default.	Alliance-Sky,igawa6	886
+version	010057D006492000	-	1.0.0	2026-11-27	0.1.9
+note	010057D006492000	-	1.0.0	about	The profile comes from Banana Native.
+note	010057D006492000	-	1.0.0	new	Builds update 1.0.5, at 30 fps.	Alliance-Sky	767
+version	01005A20190A6000	-	1.1.0	2026-11-30	0.1.10
+note	01005A20190A6000	-	1.1.0	about	The frame rate data comes from the FPSLocker Warehouse.
+note	01005A20190A6000	-	1.1.0	new	Frame rate caps from 20 to 60 fps. 60 fps is the default.	igawa6
+version	01005A20190A6000	-	1.0.0	2026-11-29	0.1.10
+note	01005A20190A6000	-	1.0.0	new	Builds update 1.70.	tapionallanaire	843,847,850,853
+version	01005CA01580E000	-	1.3.2	2026-11-29	0.1.10
+note	01005CA01580E000	-	1.3.2	fixed	The party's portraits in battle are no longer black.	igawa6
+version	01005CA01580E000	-	1.3.1	2026-11-28	0.1.10
+note	01005CA01580E000	-	1.3.1	shaders	Builds read only the files that hold shaders, so the shader step is faster.	igawa6
+version	01005CA01580E000	-	1.3.0	2026-11-27	0.1.9
+note	01005CA01580E000	-	1.3.0	not	The HD resolution option is gone.	igawa6
+version	01005CA01580E000	-	1.2.1	2026-11-25	0.1.8
+note	01005CA01580E000	-	1.2.1	shaders	The first start stutters less, shaders of this game are prepared before you play.	igawa6
+version	01005CA01580E000	-	1.2.0	2026-11-21	0.1.6
+note	01005CA01580E000	-	1.2.0	new	Display Fill: the picture takes the shape of your screen. Not tested on this game.	igawa6
+version	01005CA01580E000	-	1.1.0	2026-11-18	0.1.4
+note	01005CA01580E000	-	1.1.0	about	The frame rate data comes from the FPSLocker Warehouse.
+note	01005CA01580E000	-	1.1.0	about	The HD resolution is cucholix's mod.
+note	01005CA01580E000	-	1.1.0	new	Frame rate caps from 20 to 120 fps. 60 fps is the default.	igawa6
+note	01005CA01580E000	-	1.1.0	new	HD resolution, an option for 1080p docked or 720p handheld.	igawa6
+version	01005CA01580E000	-	1.0.0	2026-11-13	0.1.0
+note	01005CA01580E000	-	1.0.0	about	The profile comes from Banana Native.
+note	01005CA01580E000	-	1.0.0	new	Builds update 1.0.2, at 60 fps.	igawa6
+version	01006000040C2000	-	1.0.3	2026-11-25	0.1.8
+note	01006000040C2000	-	1.0.3	changed	Starts at 60 fps until you pick a frame rate cap. The game's own rate stays a choice.	igawa6
+version	01006000040C2000	-	1.0.2	2026-11-25	0.1.8
+note	01006000040C2000	-	1.0.2	fixed	The list offers the frame rate caps of this game.	igawa6
+version	01006000040C2000	-	1.0.1	2026-11-22	0.1.7
+note	01006000040C2000	-	1.0.1	fixed	Less processor time and memory for textures the game writes itself.	ts-miller
+version	01006000040C2000	-	1.0.0	2026-11-22	0.1.7
+note	01006000040C2000	-	1.0.0	about	The profile comes from Banana Native.
+note	01006000040C2000	-	1.0.0	new	Builds update 1.0.1, with frame rate caps of 20, 30, 45 and 60 fps. The first start prepares the shaders of the opening.	999sian,igawa6	140
+version	0100606026F12000	-	1.3.0	2026-11-29	0.1.10
+note	0100606026F12000	-	1.3.0	new	Fire lighting fix, an option that is on: fire and smoke no longer flash blue and white.	tapionallanaire,igawa6	567
+version	0100606026F12000	-	1.2.2	2026-11-27	0.1.9
+note	0100606026F12000	-	1.2.2	fixed	The companion loads, the game could keep it from loading.	danielcamilo1	611
+version	0100606026F12000	-	1.2.1	2026-11-25	0.1.8
+note	0100606026F12000	-	1.2.1	shaders	The first start prepares more of the shaders the game needs.	igawa6
+version	0100606026F12000	-	1.2.0	2026-11-21	0.1.6
+note	0100606026F12000	-	1.2.0	new	Display Fill: the picture takes the shape of your screen. Not tested on this game.	igawa6
+version	0100606026F12000	-	1.1.0	2026-11-18	0.1.4
+note	0100606026F12000	-	1.1.0	about	The frame rate data comes from the FPSLocker Warehouse.
+note	0100606026F12000	-	1.1.0	new	Frame rate caps from 20 to 120 fps. 60 fps is the default.	igawa6
+version	0100606026F12000	-	1.0.1	2026-11-16	0.1.2
+note	0100606026F12000	-	1.0.1	shaders	The first start stutters less, shaders of this game are prepared before you play.	igawa6
+version	0100606026F12000	-	1.0.0	2026-11-16	0.1.2
+note	0100606026F12000	-	1.0.0	about	The profile comes from Banana Native.
+note	0100606026F12000	-	1.0.0	new	Builds update 1.0.1. Fog and fire are drawn right, and every shader is built.	igawa6
+version	010060A00B53C000	-	1.0.0	2026-12-01	0.1.10
+note	010060A00B53C000	-	1.0.0	new	Builds update 1.1.3167.	rossmessing	1242
+version	010062E01FE0C000	-	1.0.2	2026-11-27	0.1.9
+note	010062E01FE0C000	-	1.0.2	fixed	The resolution scale works at 2x.	intermission88	734
+version	010062E01FE0C000	-	1.0.1	2026-11-27	0.1.9
+note	010062E01FE0C000	-	1.0.1	fixed	No more graphics errors in some scenes.	intermission88	629
+version	010062E01FE0C000	-	1.0.0	2026-11-22	0.1.7
+note	010062E01FE0C000	-	1.0.0	about	The frame rate data comes from the FPSLocker Warehouse.
+note	010062E01FE0C000	-	1.0.0	new	Builds update 1.2.2, with frame rate caps up to 120 fps. 60 fps is the default. The first start prepares the shaders of the opening.	intermission88	268,269
+version	0100633007D48000	-	1.0.0	2026-11-30	0.1.10
+note	0100633007D48000	-	1.0.0	about	The profile comes from Banana Native.
+note	0100633007D48000	-	1.0.0	new	Builds update 1.5.12620, with frame rate caps from 30 to 120 fps. 60 fps is the default.	rossmessing,igawa6	1125,1208
+version	0100646009FBE000	-	1.0.0	2026-11-30	0.1.10
+note	0100646009FBE000	-	1.0.0	about	The profile comes from Banana Native.
+note	0100646009FBE000	-	1.0.0	new	Builds update 1.25.0, at 60 fps.	rossmessing	1056
+version	010065301A2E0000	-	1.0.2	2026-11-25	0.1.8
+note	010065301A2E0000	-	1.0.2	changed	Starts at 60 fps until you pick a frame rate cap. The game's own rate stays a choice.	igawa6
+version	010065301A2E0000	-	1.0.1	2026-11-25	0.1.8
+note	010065301A2E0000	-	1.0.1	fixed	The list offers the frame rate caps of this game.	igawa6
+version	010065301A2E0000	-	1.0.0	2026-11-22	0.1.7
+note	010065301A2E0000	-	1.0.0	new	Builds update 1.1.0, with frame rate caps of 20, 30 and 60 fps. The first start prepares the shaders of the opening.	igawa6
+version	010069401ADB8000	-	1.1.1	2026-11-25	0.1.8
+note	010069401ADB8000	-	1.1.1	changed	Starts at 60 fps until you pick a frame rate cap. The game's own rate stays a choice.	igawa6
+version	010069401ADB8000	-	1.1.0	2026-11-21	0.1.6
+note	010069401ADB8000	-	1.1.0	new	Display Fill: the picture takes the shape of your screen. Not tested on this game.	igawa6
+version	010069401ADB8000	-	1.0.0	2026-11-20	0.1.6
+note	010069401ADB8000	-	1.0.0	about	The profile comes from Banana Native.
+note	010069401ADB8000	-	1.0.0	new	Builds update 1.05, with frame rate caps up to 120 fps. The first start prepares the shaders of the opening.	igawa6
+version	010069C01AB82000	-	1.0.0	2026-11-30	0.1.10
+note	010069C01AB82000	-	1.0.0	about	The profile comes from Banana Native.
+note	010069C01AB82000	-	1.0.0	new	Builds update 1.0.3.	igawa6
+version	01006A800016E000	-	1.0.0	2026-11-28	0.1.10
+note	01006A800016E000	-	1.0.0	about	The profile comes from Banana Native.
+note	01006A800016E000	-	1.0.0	new	Builds update 13.0.5.	bryan-era24	719
+version	01006AE02236C000	-	1.0.1	2026-11-25	0.1.8
+note	01006AE02236C000	-	1.0.1	changed	Starts at 60 fps until you pick a frame rate cap. The game's own rate stays a choice.	igawa6
+version	01006AE02236C000	-	1.0.0	2026-11-20	0.1.6
+note	01006AE02236C000	-	1.0.0	new	Builds the base game 1.0.0 and update N1.10, with frame rate caps from 20 to 120 fps, as an experiment.	tapionallanaire,igawa6	197
+version	01006B601380E000	-	1.1.1	2026-11-25	0.1.8
+note	01006B601380E000	-	1.1.1	shaders	The first start stutters less, shaders of this game are prepared before you play.	igawa6
+version	01006B601380E000	-	1.1.0	2026-11-21	0.1.6
+note	01006B601380E000	-	1.1.0	new	Display Fill: the picture takes the shape of your screen. Not tested on this game.	igawa6
+version	01006B601380E000	-	1.0.3	2026-11-19	0.1.5
+note	01006B601380E000	-	1.0.3	shaders	Builds read only the files that hold shaders, so the shader step is faster.	igawa6
+version	01006B601380E000	-	1.0.2	2026-11-18	0.1.4
+note	01006B601380E000	-	1.0.2	fixed	A build that lacks those shaders is seen as incomplete and gets them.	igawa6
+version	01006B601380E000	-	1.0.1	2026-11-16	0.1.4
+note	01006B601380E000	-	1.0.1	fixed	A build on the phone has all particle shaders.	intermission88	37
+version	01006B601380E000	-	1.0.0	2026-11-16	0.1.2
+note	01006B601380E000	-	1.0.0	new	Builds the base game 1.0.0.	intermission88	34
+version	01006BB00C6F0000	-	1.2.3	2026-11-28	0.1.10
+note	01006BB00C6F0000	-	1.2.3	shaders	Builds read only the files that hold shaders, so the shader step is faster.	igawa6
+version	01006BB00C6F0000	-	1.2.2	2026-11-25	0.1.8
+note	01006BB00C6F0000	-	1.2.2	fixed	A Hold 60 fps row that did nothing is gone from its settings.	igawa6
+version	01006BB00C6F0000	-	1.2.1	2026-11-25	0.1.8
+note	01006BB00C6F0000	-	1.2.1	shaders	The first start prepares more of the shaders the game needs.	igawa6
+version	01006BB00C6F0000	-	1.2.0	2026-11-21	0.1.6
+note	01006BB00C6F0000	-	1.2.0	new	Display Fill: the picture takes the shape of your screen. Not tested on this game.	igawa6
+version	01006BB00C6F0000	-	1.1.1	2026-11-19	0.1.5
+note	01006BB00C6F0000	-	1.1.1	fixed	A cap of 30 fps sets the game's own clock to 30 too.	igawa6
+version	01006BB00C6F0000	-	1.1.0	2026-11-18	0.1.4
+note	01006BB00C6F0000	-	1.1.0	new	Frame rate caps of 30 and 60 fps. 60 fps is the default.	igawa6
+version	01006BB00C6F0000	-	1.0.1	2026-11-16	0.1.2
+note	01006BB00C6F0000	-	1.0.1	shaders	The first start stutters less, shaders of this game are prepared before you play.	igawa6
+version	01006BB00C6F0000	-	1.0.0	2026-11-12	0.1.0
+note	01006BB00C6F0000	-	1.0.0	about	The profile comes from Banana Native.
+note	01006BB00C6F0000	-	1.0.0	new	Builds update 1.1.0, at 60 fps.	igawa6
+version	01006C300E9F0000	-	1.0.0	2026-11-30	0.1.10
+note	01006C300E9F0000	-	1.0.0	about	The profile comes from Banana Native.
+note	01006C300E9F0000	-	1.0.0	about	The frame rate data comes from the FPSLocker Warehouse.
+note	01006C300E9F0000	-	1.0.0	new	Builds update 1.0.4, with frame rate caps from 20 to 120 fps. 60 fps is the default.	igawa6	1207
+version	01006C7021024000	-	1.0.0	2026-11-29	0.1.10
+note	01006C7021024000	-	1.0.0	new	Builds update 1.0.4. The riders' wearpacks draw right.	ridhanwara	824,841
+version	01006D0017F7A000	-	1.0.1	2026-12-01	0.1.10
+note	01006D0017F7A000	-	1.0.1	changed	A Turnip driver is suggested on Qualcomm's own driver.	igawa6
+version	01006D0017F7A000	-	1.0.0	2026-12-01	0.1.10
+note	01006D0017F7A000	-	1.0.0	new	Builds update 1.0.1.	aaron4567891-prog	755
+version	01006F600FFC8000	-	1.0.2	2026-11-27	0.1.9
+note	01006F600FFC8000	-	1.0.2	fixed	The streets no longer draw as noise.	intermission88	729
+version	01006F600FFC8000	-	1.0.1	2026-11-25	0.1.8
+note	01006F600FFC8000	-	1.0.1	changed	Starts at 60 fps until you pick a frame rate cap. The game's own rate stays a choice.	igawa6
+version	01006F600FFC8000	-	1.0.0	2026-11-25	0.1.8
+note	01006F600FFC8000	-	1.0.0	new	Builds update 1.0.1, with frame rate caps up to 120 fps, as an experiment.	intermission88	469
+version	01006F8002326000	-	1.1.2	2026-11-29	0.1.10
+note	01006F8002326000	-	1.1.2	fixed	Mods that change the same files as the 60 fps speed fix work with it.	catmona	685
+version	01006F8002326000	-	1.1.1	2026-11-28	0.1.10
+note	01006F8002326000	-	1.1.1	shaders	Builds read only the files that hold shaders, so the shader step is faster.	igawa6
+version	01006F8002326000	-	1.1.0	2026-11-25	0.1.8
+note	01006F8002326000	-	1.1.0	about	The 60 fps speed fix is tmouh's ACNH 60 FPS and SpeedFix.
+note	01006F8002326000	-	1.1.0	new	Plays at 60 fps with the game's normal speed. The game's own 30 fps stays a choice.	igawa6
+version	01006F8002326000	-	1.0.0	2026-11-12	0.1.0
+note	01006F8002326000	-	1.0.0	about	The profile comes from Banana Native.
+note	01006F8002326000	-	1.0.0	new	Builds update 3.0.3, at the game's 30 fps.	igawa6
+version	0100713016CCC000	-	1.0.0	2026-11-30	0.1.10
+note	0100713016CCC000	-	1.0.0	about	The profile comes from Banana Native.
+note	0100713016CCC000	-	1.0.0	new	Builds update 1.0.2, at the game's own rate or 60 fps. 60 fps is the default.	igawa6	1190
+version	01007300020FA000	-	1.1.1	2026-11-28	0.1.10
+note	01007300020FA000	-	1.1.1	shaders	Builds read only the files that hold shaders, so the shader step is faster.	igawa6
+version	01007300020FA000	-	1.1.0	2026-11-21	0.1.6
+note	01007300020FA000	-	1.1.0	new	Display Fill: the picture takes the shape of your screen. Not tested on this game.	igawa6
+version	01007300020FA000	-	1.0.0	2026-11-19	0.1.5
+note	01007300020FA000	-	1.0.0	about	The profile comes from Banana Native.
+note	01007300020FA000	-	1.0.0	new	Builds update 1.0.1, with frame rate caps from 20 to 120 fps. 60 fps is the default. The first start prepares the shaders of the opening.	igawa6
+version	0100739018020000	-	1.1.0	2026-12-01	0.1.10
+note	0100739018020000	-	1.1.0	new	Builds on a PC too.	intermission88	889,1122
+version	0100739018020000	-	1.0.0	2026-11-25	0.1.8
+note	0100739018020000	-	1.0.0	new	Builds update 1.17, first played on an AYN Thor.	intermission88	460
+version	010074F013262000	-	1.0.0	2026-11-27	0.1.10
+note	010074F013262000	-	1.0.0	about	The profile comes from Banana Native.
+note	010074F013262000	-	1.0.0	new	Builds update 2.2.1, in a language the game has.	tapionallanaire	639
+version	010075101EF84000	-	1.0.0	2026-11-25	0.1.8
+note	010075101EF84000	-	1.0.0	new	Builds the base game 1.0.0, at 60 fps.	dnyan007	379
+version	0100755017EE0000	-	1.1.0	2026-11-27	0.1.9
+note	0100755017EE0000	-	1.1.0	game	Builds update 2.2.0 too.	tapionallanaire	800
+version	0100755017EE0000	-	1.0.0	2026-11-25	0.1.8
+note	0100755017EE0000	-	1.0.0	new	Builds update 1.5.0, for offline play.	tapionallanaire	224
+version	010076F0049A2000	-	1.0.0	2026-11-30	0.1.10
+note	010076F0049A2000	-	1.0.0	about	The profile comes from Banana Native.
+note	010076F0049A2000	-	1.0.0	new	Builds update 1.1. Characters are not black, with an option that fixes them.		904,970
+version	010079200D330000	-	1.0.0	2026-12-01	0.1.10
+note	010079200D330000	-	1.0.0	about	The profile was first made with nx2android's experimental port.
+note	010079200D330000	-	1.0.0	new	Builds update 1.5.3, with a first profile.	zeedif	1067
+version	01007960049A0000	-	1.0.0	2026-11-30	0.1.10
+note	01007960049A0000	-	1.0.0	about	The profile comes from Banana Native.
+note	01007960049A0000	-	1.0.0	new	Builds update 1.2.		1016
+version	01007A2027548000	-	1.0.1	2026-11-25	0.1.8
+note	01007A2027548000	-	1.0.1	changed	Starts at 60 fps until you pick a frame rate cap. The game's own rate stays a choice.	igawa6
+version	01007A2027548000	-	1.0.0	2026-11-20	0.1.6
+note	01007A2027548000	-	1.0.0	new	Builds update 1.0.3, with frame rate caps from 20 to 120 fps, as an experiment.	tapionallanaire,igawa6	164
+version	01007A3024D10000	-	1.0.0	2026-11-28	0.1.10
+note	01007A3024D10000	-	1.0.0	new	Builds the base game 1.0.0 and update 1.0.2. A Turnip driver is suggested on Qualcomm's own driver.	Sed-El	792
+version	01007C600EB42000	-	1.0.0	2026-11-30	0.1.10
+note	01007C600EB42000	-	1.0.0	new	Builds update 1.1.1, with frame rate caps from 20 to 120 fps. 60 fps is the default.	igawa6	1182
+version	01007E3006DDA000	-	1.0.1	2026-12-01	0.1.10
+note	01007E3006DDA000	-	1.0.1	fixed	Fire and ice marks draw right.	intermission88	1094
+version	01007E3006DDA000	-	1.0.0	2026-11-29	0.1.10
+note	01007E3006DDA000	-	1.0.0	about	The frame rate data comes from the FPSLocker Warehouse.
+note	01007E3006DDA000	-	1.0.0	new	Builds update 4.0.0a, with frame rate caps of 20, 30 and 60 fps. 60 fps is the default. The opening movie plays.	intermission88	566,962,963
+version	01007EF00011E000	-	1.3.6	2026-11-29	0.1.10
+note	01007EF00011E000	-	1.3.6	fixed	Outdoor scenes need less processor time for their textures.	Filip722	1059
+version	01007EF00011E000	-	1.3.5	2026-11-29	0.1.10
+note	01007EF00011E000	-	1.3.5	fixed	Outdoor scenes need less processor time for their render targets.	Filip722	1054
+version	01007EF00011E000	-	1.3.4	2026-11-27	0.1.9
+note	01007EF00011E000	-	1.3.4	fixed	The sound keeps its speed at a cap of 30 fps.	igawa6
+version	01007EF00011E000	-	1.3.3	2026-11-25	0.1.8
+note	01007EF00011E000	-	1.3.3	shaders	The first start stutters less, shaders of this game are prepared before you play.	igawa6
+version	01007EF00011E000	-	1.3.2	2026-11-22	0.1.7
+note	01007EF00011E000	-	1.3.2	fixed	The field runs faster, the GPU gets each frame's work sooner.	igawa6
+version	01007EF00011E000	-	1.3.1	2026-11-22	0.1.7
+note	01007EF00011E000	-	1.3.1	fixed	Shrines no longer show wrong pictures and a double image on Turnip drivers.	igawa6
+version	01007EF00011E000	-	1.3.0	2026-11-21	0.1.6
+note	01007EF00011E000	-	1.3.0	new	Display Fill on update 1.6.0: the picture takes the shape of your screen.	igawa6
+version	01007EF00011E000	-	1.2.2	2026-11-20	0.1.6
+note	01007EF00011E000	-	1.2.2	fixed	The Sheikah glow is no longer blocky.	davdxpx	178
+version	01007EF00011E000	-	1.2.1	2026-11-19	0.1.5
+note	01007EF00011E000	-	1.2.1	shaders	Builds read only the files that hold shaders, so the shader step is faster.	igawa6
+version	01007EF00011E000	-	1.2.0	2026-11-18	0.1.5
+note	01007EF00011E000	-	1.2.0	game	Builds update 1.6.0 too, with the same frame rate caps.	igawa6
+version	01007EF00011E000	-	1.1.1	2026-11-18	0.1.4
+note	01007EF00011E000	-	1.1.1	fixed	A cap of 30 fps holds its frames steadier.	igawa6
+version	01007EF00011E000	-	1.1.0	2026-11-18	0.1.4
+note	01007EF00011E000	-	1.1.0	about	The frame rate data comes from the FPSLocker Warehouse.
+note	01007EF00011E000	-	1.1.0	new	Frame rate caps from 20 to 120 fps. 60 fps is the default.	igawa6
+version	01007EF00011E000	-	1.0.0	2026-11-15	0.1.1
+note	01007EF00011E000	-	1.0.0	about	The profile comes from Banana Native.
+note	01007EF00011E000	-	1.0.0	new	Builds update 1.9.0, at 60 fps.	igawa6
+version	010082400BCC6000	-	1.0.0	2026-11-29	0.1.10
+note	010082400BCC6000	-	1.0.0	new	Builds update v458752, with frame rate caps from 30 to 120 fps. 60 fps is the default.	Alliance-Sky	907,908
+version	010085500130A000	-	1.0.1	2026-11-25	0.1.8
+note	010085500130A000	-	1.0.1	changed	Starts at 60 fps until you pick a frame rate cap. The game's own rate stays a choice.	igawa6
+version	010085500130A000	-	1.0.0	2026-11-25	0.1.8
+note	010085500130A000	-	1.0.0	new	Builds update 1.0.3, with frame rate caps up to 120 fps, as an experiment.	intermission88	368
+version	010086A022444000	-	1.0.1	2026-12-01	0.1.10
+note	010086A022444000	-	1.0.1	changed	A Turnip driver is suggested on Qualcomm's own driver.	igawa6
+version	010086A022444000	-	1.0.0	2026-12-01	0.1.10
+note	010086A022444000	-	1.0.0	about	The profile comes from Banana Native.
+note	010086A022444000	-	1.0.0	new	Builds update 1.308, and knows update 1.293.	rossmessing	1178
+version	010088401495E000	-	1.0.0	2026-11-28	0.1.10
+note	010088401495E000	-	1.0.0	new	Builds the base game 1.0.0 and update 1.1.0. A Turnip driver is suggested on Qualcomm's own driver.	Sed-El	790
+version	010089701567A000	-	1.0.0	2026-12-01	0.1.10
+note	010089701567A000	-	1.0.0	about	The profile was first made with nx2android's experimental port.
+note	010089701567A000	-	1.0.0	new	Builds update 1.1.0, with a first profile.	zeedif	1074
+version	010089B01AB44000	-	1.0.0	2026-11-25	0.1.8
+note	010089B01AB44000	-	1.0.0	new	Builds update 1.0.1.	nomnomab	332
+version	01008BA02525A000	-	1.0.1	2026-12-01	0.1.10
+note	01008BA02525A000	-	1.0.1	changed	A Turnip driver is suggested on Qualcomm's own driver.	igawa6
+version	01008BA02525A000	-	1.0.0	2026-12-01	0.1.10
+note	01008BA02525A000	-	1.0.0	new	Builds update 1.0.19657.	delusional-png	1220
+version	01008BC024FDE000	-	1.1.0	2026-11-20	0.1.6
+note	01008BC024FDE000	-	1.1.0	game	Builds update 1.0.4 too.	skyhong2002	192
+version	01008BC024FDE000	-	1.0.0	2026-11-20	0.1.6
+note	01008BC024FDE000	-	1.0.0	about	The profile comes from Banana Native.
+note	01008BC024FDE000	-	1.0.0	new	Builds update 1.0.3.	igawa6
+version	01008C0016544000	-	1.1.0	2026-11-29	0.1.10
+note	01008C0016544000	-	1.1.0	new	Frame rate caps from 30 to 120 fps. 60 fps is the default.	Alliance-Sky	937
+version	01008C0016544000	-	1.0.1	2026-11-28	0.1.10
+note	01008C0016544000	-	1.0.1	fixed	Qualcomm drivers before 512.800 draw without broken graphics.	Alliance-Sky,igawa6	907
+version	01008C0016544000	-	1.0.0	2026-11-27	0.1.9
+note	01008C0016544000	-	1.0.0	about	The profile comes from Banana Native.
+note	01008C0016544000	-	1.0.0	new	Builds the base game 1.0.45861 and the updates 2.0.59001 and 3.0.60151, at 60 fps. Play it with a Turnip driver on Qualcomm drivers before 512.800.	Alliance-Sky	659,767
+version	01008C2019598000	-	1.0.0	2026-11-29	0.1.10
+note	01008C2019598000	-	1.0.0	new	Builds update 1.0.13. The first start prepares shaders of the game.	Filip722	1046
+version	01008CF01BAAC000	-	1.1.2	2026-11-29	0.1.10
+note	01008CF01BAAC000	-	1.1.2	fixed	The device's own stick goes on working after the load screen.	thehobbit85	874
+version	01008CF01BAAC000	-	1.1.1	2026-11-28	0.1.10
+note	01008CF01BAAC000	-	1.1.1	shaders	Builds read only the files that hold shaders, so the shader step is faster.	igawa6
+version	01008CF01BAAC000	-	1.1.0	2026-11-21	0.1.6
+note	01008CF01BAAC000	-	1.1.0	new	Display Fill: the picture takes the shape of your screen. Not tested on this game.	igawa6
+version	01008CF01BAAC000	-	1.0.1	2026-11-15	0.1.1
+note	01008CF01BAAC000	-	1.0.1	changed	Play asks for your firmware first, the game crashes at its start without its fonts.	igawa6
+version	01008CF01BAAC000	-	1.0.0	2026-11-12	0.1.0
+note	01008CF01BAAC000	-	1.0.0	about	The profile comes from Banana Native.
+note	01008CF01BAAC000	-	1.0.0	new	Builds update 1.1.0, at 60 fps.	igawa6
+version	01008DB008C2C000	-	1.2.0	2026-11-25	0.1.8
+note	01008DB008C2C000	-	1.2.0	new	Frame rate caps of 40 and 45 fps.	igawa6
+version	01008DB008C2C000	-	1.1.0	2026-11-21	0.1.6
+note	01008DB008C2C000	-	1.1.0	new	Display Fill: the picture takes the shape of your screen. Not tested on this game.	igawa6
+version	01008DB008C2C000	-	1.0.2	2026-11-19	0.1.5
+note	01008DB008C2C000	-	1.0.2	shaders	Builds read only the files that hold shaders, so the shader step is faster.	igawa6
+version	01008DB008C2C000	-	1.0.1	2026-11-16	0.1.2
+note	01008DB008C2C000	-	1.0.1	shaders	The first start stutters less, shaders of this game are prepared before you play.	igawa6
+version	01008DB008C2C000	-	1.0.0	2026-11-16	0.1.2
+note	01008DB008C2C000	-	1.0.0	about	The profile comes from Banana Native.
+note	01008DB008C2C000	-	1.0.0	about	The fix for the title screen comes from nx2android.
+note	01008DB008C2C000	-	1.0.0	new	Builds update 1.3.2, at 60 fps. A guard stops a crash on the title screen when an outfit is not loaded yet.	igawa6
+version	01008DD013200000	-	1.0.1	2026-12-01	0.1.10
+note	01008DD013200000	-	1.0.1	fixed	Characters on Qualcomm's driver no longer show coloured blocks.	ltkien0105	1211
+version	01008DD013200000	-	1.0.0	2026-11-30	0.1.10
+note	01008DD013200000	-	1.0.0	new	Builds update 1.2.1, with frame rate caps from 30 to 120 fps. 60 fps is the default.	igawa6,ltkien0105	914,1180
+version	01008F6008C5E000	-	1.0.3	2026-12-01	0.1.10
+note	01008F6008C5E000	-	1.0.3	fixed	Cutscenes keep their pace at the 30 fps cap, and characters no longer shake at 60 fps.	aaron4567891-prog	1308
+version	01008F6008C5E000	-	1.0.2	2026-11-29	0.1.10
+note	01008F6008C5E000	-	1.0.2	fixed	A file the game's decoder refuses no longer stops the shader step.	igawa6
+version	01008F6008C5E000	-	1.0.1	2026-11-25	0.1.8
+note	01008F6008C5E000	-	1.0.1	shaders	The first start stutters less, shaders of this game are prepared before you play.	igawa6
+version	01008F6008C5E000	-	1.0.0	2026-11-20	0.1.6
+note	01008F6008C5E000	-	1.0.0	about	The profile comes from Banana Native.
+note	01008F6008C5E000	-	1.0.0	about	The frame rate timing comes from Fl4sh9174's mods.
+note	01008F6008C5E000	-	1.0.0	new	Builds update 4.0.0, with frame rate caps from 20 to 120 fps. 30 fps is the default.	igawa6
+version	01008FE00E2F6000	-	1.0.0	2026-11-27	0.1.9
+note	01008FE00E2F6000	-	1.0.0	new	Builds the base game 1.0.0 and update 1.8.7, at 30 or 60 fps. 60 fps is the default. Play it with a Turnip driver.		714
+version	010093801237C000	-	1.3.3	2026-11-28	0.1.10
+note	010093801237C000	-	1.3.3	shaders	Builds read only the files that hold shaders, so the shader step is faster.	igawa6
+version	010093801237C000	-	1.3.2	2026-11-25	0.1.8
+note	010093801237C000	-	1.3.2	shaders	The first start stutters less, shaders of this game are prepared before you play.	igawa6
+version	010093801237C000	-	1.3.1	2026-11-25	0.1.8
+note	010093801237C000	-	1.3.1	fixed	Loading and Continue no longer freeze on a black screen for several seconds.	ts-miller	403
+version	010093801237C000	-	1.3.0	2026-11-21	0.1.6
+note	010093801237C000	-	1.3.0	new	Display Fill: the picture takes the shape of your screen.	igawa6
+version	010093801237C000	-	1.2.0	2026-11-18	0.1.4
+note	010093801237C000	-	1.2.0	about	The frame rate timing follows theboy181's 60 fps patch.
+note	010093801237C000	-	1.2.0	new	Frame rate caps from 20 to 120 fps. 60 fps is the default.	igawa6
+version	010093801237C000	-	1.1.2	2026-11-15	0.1.1
+note	010093801237C000	-	1.1.2	fixed	The companion's page loads, and its map no longer comes slowly or flickers.	igawa6
+version	010093801237C000	-	1.1.1	2026-11-15	0.1.1
+note	010093801237C000	-	1.1.1	fixed	The screen no longer stays black after Game Over.	igawa6
+version	010093801237C000	-	1.1.0	2026-11-15	0.1.1
+note	010093801237C000	-	1.1.0	new	Cutscenes drawn by the game run at 60 fps.	igawa6
+version	010093801237C000	-	1.0.0	2026-11-12	0.1.0
+note	010093801237C000	-	1.0.0	about	The profile comes from Banana Native.
+note	010093801237C000	-	1.0.0	new	Builds update 2.1.0, at 60 fps.	igawa6
+version	010093C0215B4000	-	1.0.0	2026-11-27	0.1.9
+note	010093C0215B4000	-	1.0.0	new	Builds update 1.2.1, at its own 30 fps or at 60 fps. Play it with a Turnip driver.	buinghia98	752
+version	01009720213B0000	-	1.1.0	2026-11-21	0.1.6
+note	01009720213B0000	-	1.1.0	new	Display Fill: the picture takes the shape of your screen. Not tested on this game.	igawa6
+version	01009720213B0000	-	1.0.0	2026-11-19	0.1.5
+note	01009720213B0000	-	1.0.0	new	Builds update 1.0.6. The first start prepares the shaders of the opening.	igawa6
+version	010097F018538000	-	1.1.3	2026-11-28	0.1.10
+note	010097F018538000	-	1.1.3	shaders	Builds read only the files that hold shaders, so the shader step is faster.	igawa6
+version	010097F018538000	-	1.1.2	2026-11-25	0.1.8
+note	010097F018538000	-	1.1.2	changed	Starts at 60 fps until you pick a frame rate cap. The game's own rate stays a choice.	igawa6
+version	010097F018538000	-	1.1.1	2026-11-22	0.1.7
+note	010097F018538000	-	1.1.1	fixed	A build on the phone no longer stops while it rewrites the game's code.	igawa6
+version	010097F018538000	-	1.1.0	2026-11-21	0.1.6
+note	010097F018538000	-	1.1.0	new	Display Fill: the picture takes the shape of your screen. Not tested on this game.	igawa6
+version	010097F018538000	-	1.0.0	2026-11-19	0.1.5
+note	010097F018538000	-	1.0.0	new	Builds update 1.0.6.1267, with frame rate caps from 20 to 120 fps. The first start prepares the shaders of the opening.	igawa6
+version	010099A00BC1E000	-	1.1.0	2026-11-21	0.1.6
+note	010099A00BC1E000	-	1.1.0	new	Display Fill: the picture takes the shape of your screen. Not tested on this game.	igawa6
+version	010099A00BC1E000	-	1.0.1	2026-11-16	0.1.2
+note	010099A00BC1E000	-	1.0.1	shaders	The first start stutters less, shaders of this game are prepared before you play.	igawa6
+version	010099A00BC1E000	-	1.0.0	2026-11-16	0.1.2
+note	010099A00BC1E000	-	1.0.0	new	Builds update v131072, with a first profile.	igawa6
+version	01009B2016104000	-	1.0.0	2026-12-01	0.1.10
+note	01009B2016104000	-	1.0.0	about	The profile was first made with nx2android's experimental port.
+note	01009B2016104000	-	1.0.0	new	Builds update 1.2.0, with a first profile.	zeedif	1071
+version	01009BF0072D4000	-	1.0.0	2026-11-25	0.1.8
+note	01009BF0072D4000	-	1.0.0	about	The profile comes from Banana Native.
+note	01009BF0072D4000	-	1.0.0	new	Builds update 1.4.2, first played on an AYN Thor.	intermission88	380
+version	01009CC00C97C000	-	1.0.0	2026-12-01	0.1.10
+note	01009CC00C97C000	-	1.0.0	new	Builds update 1.0.6 of the free edition.	marojiro	941,1244
+version	01009D901BC56000	-	1.0.0	2026-12-01	0.1.10
+note	01009D901BC56000	-	1.0.0	about	The profile comes from Banana Native.
+note	01009D901BC56000	-	1.0.0	new	Builds update 1.1.0. The opening movie no longer stays on its last frame.	aaron4567891-prog	998,999
+version	0100A00019DE0000	-	1.0.0	2026-12-02	0.1.10
+note	0100A00019DE0000	-	1.0.0	about	The profile comes from Banana Native.
+note	0100A00019DE0000	-	1.0.0	new	Builds update 1.0 (1.0.141667), with frame rate caps from 20 to 120 fps.	igawa6	1324
+version	0100A0F00DA68000	-	1.1.2	2026-11-28	0.1.10
+note	0100A0F00DA68000	-	1.1.2	shaders	Builds read only the files that hold shaders, so the shader step is faster.	igawa6
+version	0100A0F00DA68000	-	1.1.1	2026-11-25	0.1.8
+note	0100A0F00DA68000	-	1.1.1	shaders	The first start stutters less, shaders of this game are prepared before you play.	igawa6
+version	0100A0F00DA68000	-	1.1.0	2026-11-21	0.1.6
+note	0100A0F00DA68000	-	1.1.0	new	Display Fill: the picture takes the shape of your screen. Not tested on this game.	igawa6
+version	0100A0F00DA68000	-	1.0.0	2026-11-18	0.1.4
+note	0100A0F00DA68000	-	1.0.0	new	Builds update 2.1.0, with a first profile.	igawa6
+version	0100A250097F0000	-	1.0.0	2026-11-29	0.1.10
+note	0100A250097F0000	-	1.0.0	new	Builds the base game 1.0.0.	dnyan007	530
+version	0100A3501946E000	-	1.0.0	2026-11-28	0.1.10
+note	0100A3501946E000	-	1.0.0	about	The profile comes from Banana Native.
+note	0100A3501946E000	-	1.0.0	new	Builds update 1.1.1, at 60 fps.	zelkibuilds	548
+version	0100A3D008C5C000	-	1.1.1	2026-12-01	0.1.10
+note	0100A3D008C5C000	-	1.1.1	fixed	Cutscenes keep their pace at the 30 fps cap, and characters no longer shake at 60 fps.	aaron4567891-prog	1308
+version	0100A3D008C5C000	-	1.1.0	2026-11-30	0.1.10
+note	0100A3D008C5C000	-	1.1.0	new	Code mods with hooks run, such as Pokémon Compass on update 4.0.0.	davdxpx	1101
+version	0100A3D008C5C000	-	1.0.1	2026-11-29	0.1.10
+note	0100A3D008C5C000	-	1.0.1	fixed	A file the game's decoder refuses no longer stops the shader step.	igawa6
+version	0100A3D008C5C000	-	1.0.0	2026-11-20	0.1.6
+note	0100A3D008C5C000	-	1.0.0	about	The profile comes from Banana Native.
+note	0100A3D008C5C000	-	1.0.0	about	The frame rate timing comes from Fl4sh9174's mods.
+note	0100A3D008C5C000	-	1.0.0	about	Part of the memory layout comes from nx2android.
+note	0100A3D008C5C000	-	1.0.0	new	Builds update 4.0.0, with frame rate caps from 20 to 120 fps. 30 fps is the default. The first start prepares the shaders of the opening.	igawa6
+version	0100A6301214E000	-	1.2.0	2026-12-01	0.1.10
+note	0100A6301214E000	-	1.2.0	new	Code mods get an SD card and their plugins, such as Cobalt.	davdxpx	1133
+version	0100A6301214E000	-	1.1.3	2026-11-28	0.1.10
+note	0100A6301214E000	-	1.1.3	shaders	Builds read only the files that hold shaders, so the shader step is faster.	igawa6
+version	0100A6301214E000	-	1.1.2	2026-11-28	0.1.10
+note	0100A6301214E000	-	1.1.2	fixed	A larger memory region, against a crash in the Somniel.	igawa6
+version	0100A6301214E000	-	1.1.1	2026-11-25	0.1.8
+note	0100A6301214E000	-	1.1.1	changed	Memory is laid out as in newer games.	gerdguerrero	540
+version	0100A6301214E000	-	1.1.0	2026-11-18	0.1.4
+note	0100A6301214E000	-	1.1.0	about	The frame rate data comes from the FPSLocker Warehouse.
+note	0100A6301214E000	-	1.1.0	new	Frame rate caps up to 60 fps.	igawa6
+version	0100A6301214E000	-	1.0.1	2026-11-15	0.1.1
+note	0100A6301214E000	-	1.0.1	fixed	A build no longer stops over shaders the profile did not list.	igawa6
+version	0100A6301214E000	-	1.0.0	2026-11-12	0.1.0
+note	0100A6301214E000	-	1.0.0	about	The profile comes from Banana Native.
+note	0100A6301214E000	-	1.0.0	new	Builds update 2.0.0, at 60 fps.	igawa6
+version	0100A7C01B792000	-	1.1.0	2026-12-01	0.1.10
+note	0100A7C01B792000	-	1.1.0	new	Builds on a PC too.	intermission88	889,1122
+version	0100A7C01B792000	-	1.0.0	2026-11-25	0.1.8
+note	0100A7C01B792000	-	1.0.0	new	Builds update 1.1.3.0, at 60 fps on an AYN Thor.	intermission88	479
+version	0100A9D01C446000	-	1.0.0	2026-11-27	0.1.9
+note	0100A9D01C446000	-	1.0.0	about	The profile comes from Banana Native.
+note	0100A9D01C446000	-	1.0.0	new	Builds update 1.2.0, and knows the base game 1.0.0 and update 1.1.0. Not tried on a phone yet.	tapionallanaire	575
+version	0100ABF008968000	-	1.2.1	2026-11-25	0.1.8
+note	0100ABF008968000	-	1.2.1	shaders	The first start stutters less, shaders of this game are prepared before you play.	igawa6
+version	0100ABF008968000	-	1.2.0	2026-11-25	0.1.8
+note	0100ABF008968000	-	1.2.0	new	Frame rate caps of 40 and 45 fps.	igawa6
+version	0100ABF008968000	-	1.1.0	2026-11-21	0.1.6
+note	0100ABF008968000	-	1.1.0	new	Display Fill: the picture takes the shape of your screen. Not tested on this game.	igawa6
+version	0100ABF008968000	-	1.0.1	2026-11-19	0.1.5
+note	0100ABF008968000	-	1.0.1	shaders	Builds read only the files that hold shaders, so the shader step is faster.	igawa6
+version	0100ABF008968000	-	1.0.0	2026-11-15	0.1.1
+note	0100ABF008968000	-	1.0.0	about	The profile comes from Banana Native.
+note	0100ABF008968000	-	1.0.0	new	Builds update 1.3.2, at 60 fps and with its companion.	igawa6
+version	0100AC30133EC000	-	1.0.0	2026-12-01	0.1.10
+note	0100AC30133EC000	-	1.0.0	about	The profile was first made with nx2android's experimental port.
+note	0100AC30133EC000	-	1.0.0	new	Builds update 1.3.2, with a first profile.	zeedif	1069
+version	0100ACD0163D0000	-	1.0.1	2026-11-29	0.1.10
+note	0100ACD0163D0000	-	1.0.1	fixed	Builds again, the update that carries the whole game imports over a base without its own files.	tapionallanaire	881
+version	0100ACD0163D0000	-	1.0.0	2026-11-27	0.1.9
+note	0100ACD0163D0000	-	1.0.0	about	The profile comes from Banana Native.
+note	0100ACD0163D0000	-	1.0.0	new	Builds update 1.0.5. Play it with a Turnip driver, its fixes for roads, road markings and decals are on there.	tapionallanaire	657
+version	0100AD80208A8000	-	1.1.2	2026-11-28	0.1.10
+note	0100AD80208A8000	-	1.1.2	shaders	Builds read only the files that hold shaders, so the shader step is faster.	igawa6
+version	0100AD80208A8000	-	1.1.1	2026-11-25	0.1.8
+note	0100AD80208A8000	-	1.1.1	shaders	The first start prepares more of the shaders the game needs.	igawa6
+version	0100AD80208A8000	-	1.1.0	2026-11-21	0.1.6
+note	0100AD80208A8000	-	1.1.0	new	Display Fill: the picture takes the shape of your screen. Not tested on this game.	igawa6
+version	0100AD80208A8000	-	1.0.0	2026-11-19	0.1.5
+note	0100AD80208A8000	-	1.0.0	about	The frame rate data comes from the FPSLocker Warehouse.
+note	0100AD80208A8000	-	1.0.0	new	Builds update 1.80, with frame rate caps up to 120 fps. 30 fps is the default. The first start prepares the shaders of the opening.	igawa6
+version	0100B0C0086B0000	-	1.1.0	2026-11-30	0.1.10
+note	0100B0C0086B0000	-	1.1.0	not	Caps of 15, 20 and 30 fps are gone, the game ran slow with them. Its own rate and 60 fps stay.	igawa6
+version	0100B0C0086B0000	-	1.0.0	2026-11-30	0.1.10
+note	0100B0C0086B0000	-	1.0.0	new	Builds update 1.0.1.	igawa6	1179
+version	0100B63016916000	-	1.1.2	2026-11-28	0.1.10
+note	0100B63016916000	-	1.1.2	shaders	Builds read only the files that hold shaders, so the shader step is faster.	igawa6
+version	0100B63016916000	-	1.1.1	2026-11-25	0.1.8
+note	0100B63016916000	-	1.1.1	shaders	The first start stutters less, shaders of this game are prepared before you play.	igawa6
+version	0100B63016916000	-	1.1.0	2026-11-21	0.1.6
+note	0100B63016916000	-	1.1.0	new	Display Fill: the picture takes the shape of your screen. Not tested on this game.	igawa6
+version	0100B63016916000	-	1.0.0	2026-11-18	0.1.4
+note	0100B63016916000	-	1.0.0	new	Builds update 1.4.2.0, with frame rate caps up to 120 fps. 60 fps is the default.	igawa6
+version	0100B8A026F14000	-	1.0.0	2026-12-01	0.1.10
+note	0100B8A026F14000	-	1.0.0	about	The profile comes from Banana Native.
+note	0100B8A026F14000	-	1.0.0	about	The frame rate data comes from the FPSLocker Warehouse.
+note	0100B8A026F14000	-	1.0.0	new	Builds update 1.0.1, with frame rate caps up to 120 fps and the fire lighting fix. 60 fps is the default.	joonhyuk	1117
+version	0100B8E016F76000	-	1.0.2	2026-11-28	0.1.10
+note	0100B8E016F76000	-	1.0.2	shaders	Builds read only the files that hold shaders, so the shader step is faster.	igawa6
+version	0100B8E016F76000	-	1.0.1	2026-11-27	0.1.9
+note	0100B8E016F76000	-	1.0.1	fixed	Textures no longer go missing and no black box shows, where their memory lies in two parts.	igawa6
+version	0100B8E016F76000	-	1.0.0	2026-11-20	0.1.6
+note	0100B8E016F76000	-	1.0.0	about	The profile comes from Banana Native.
+note	0100B8E016F76000	-	1.0.0	new	Builds update 1.0.3 at 30, 40, 45 or 60 fps. 60 fps is the default. The first start prepares the shaders of the opening.	igawa6
+version	0100B98019068000	-	1.0.0	2026-12-01	0.1.10
+note	0100B98019068000	-	1.0.0	new	Builds update 1.0.4.	rossmessing	1154
+version	0100BA0003EEA000	-	1.0.0	2026-12-01	0.1.10
+note	0100BA0003EEA000	-	1.0.0	about	The profile was first made with nx2android's experimental port.
+note	0100BA0003EEA000	-	1.0.0	new	Builds update 1.6.2, with a first profile.	zeedif	1065
+version	0100BA4026E94000	-	1.1.2	2026-11-28	0.1.10
+note	0100BA4026E94000	-	1.1.2	shaders	Builds read only the files that hold shaders, so the shader step is faster.	igawa6
+version	0100BA4026E94000	-	1.1.1	2026-11-25	0.1.8
+note	0100BA4026E94000	-	1.1.1	shaders	The first start stutters less, shaders of this game are prepared before you play.	igawa6
+version	0100BA4026E94000	-	1.1.0	2026-11-21	0.1.6
+note	0100BA4026E94000	-	1.1.0	new	Display Fill: the picture takes the shape of your screen. Not tested on this game.	igawa6
+version	0100BA4026E94000	-	1.0.0	2026-11-12	0.1.0
+note	0100BA4026E94000	-	1.0.0	about	The profile comes from Banana Native.
+note	0100BA4026E94000	-	1.0.0	new	Builds update 1.1.0, at 60 fps.	igawa6
+version	0100BC0018138000	-	1.0.0	2026-11-25	0.1.8
+note	0100BC0018138000	-	1.0.0	about	The profile comes from nxnative.
+note	0100BC0018138000	-	1.0.0	new	Builds update 1.0.1, at 60 fps on an AYN Thor.	intermission88	443
+version	0100C250115DC000	-	1.0.0	2026-12-01	0.1.10
+note	0100C250115DC000	-	1.0.0	about	The profile was first made with nx2android's experimental port.
+note	0100C250115DC000	-	1.0.0	new	Builds update 1.4.2, with a first profile.	zeedif	1068
+version	0100C2901153C000	-	1.1.2	2026-11-28	0.1.10
+note	0100C2901153C000	-	1.1.2	shaders	Builds read only the files that hold shaders, so the shader step is faster.	igawa6
+version	0100C2901153C000	-	1.1.1	2026-11-25	0.1.8
+note	0100C2901153C000	-	1.1.1	shaders	The first start stutters less, shaders of this game are prepared before you play.	igawa6
+version	0100C2901153C000	-	1.1.0	2026-11-21	0.1.6
+note	0100C2901153C000	-	1.1.0	new	Display Fill: the picture takes the shape of your screen. Not tested on this game.	igawa6
+version	0100C2901153C000	-	1.0.0	2026-11-18	0.1.4
+note	0100C2901153C000	-	1.0.0	new	Builds the base game, with a first profile.	igawa6
+version	0100C49025D3E000	-	1.4.0	2026-12-01	0.1.10
+note	0100C49025D3E000	-	1.4.0	new	A lock that spins before it sleeps, against stutter at 60 fps. It is off by default.	intermission88	992
+version	0100C49025D3E000	-	1.3.1	2026-11-25	0.1.8
+note	0100C49025D3E000	-	1.3.1	shaders	The first start prepares more of the shaders the game needs.	igawa6
+version	0100C49025D3E000	-	1.3.0	2026-11-25	0.1.8
+note	0100C49025D3E000	-	1.3.0	new	Frame rate caps of 40 and 45 fps. The game starts at its own 30 fps.	igawa6
+version	0100C49025D3E000	-	1.2.2	2026-11-22	0.1.7
+note	0100C49025D3E000	-	1.2.2	fixed	The game no longer crashes when a second controller joins.	intermission88	284
+version	0100C49025D3E000	-	1.2.1	2026-11-22	0.1.7
+note	0100C49025D3E000	-	1.2.1	shaders	The first start draws the 3D scenes, they stayed black for the whole run.	igawa6
+version	0100C49025D3E000	-	1.2.0	2026-11-21	0.1.6
+note	0100C49025D3E000	-	1.2.0	new	Display Fill: the picture takes the shape of your screen. Not tested on this game.	igawa6
+version	0100C49025D3E000	-	1.1.0	2026-11-20	0.1.6
+note	0100C49025D3E000	-	1.1.0	game	Builds update 1.8d.f570 too.	intermission88	152
+version	0100C49025D3E000	-	1.0.0	2026-11-18	0.1.5
+note	0100C49025D3E000	-	1.0.0	about	The profile comes from Banana Native.
+note	0100C49025D3E000	-	1.0.0	new	Builds update 1.8d.6523, at 30 fps.	igawa6
+version	0100C5000F294000	-	1.0.0	2026-11-27	0.1.9
+note	0100C5000F294000	-	1.0.0	new	Builds update 1.14.0, at 60 fps.	marojiro	747
+version	0100C510166F0000	-	1.1.2	2026-11-28	0.1.10
+note	0100C510166F0000	-	1.1.2	shaders	Builds read only the files that hold shaders, so the shader step is faster.	igawa6
+version	0100C510166F0000	-	1.1.1	2026-11-25	0.1.8
+note	0100C510166F0000	-	1.1.1	shaders	The first start stutters less, shaders of this game are prepared before you play.	igawa6
+version	0100C510166F0000	-	1.1.0	2026-11-21	0.1.6
+note	0100C510166F0000	-	1.1.0	new	Display Fill: the picture takes the shape of your screen. Not tested on this game.	igawa6
+version	0100C510166F0000	-	1.0.0	2026-11-18	0.1.4
+note	0100C510166F0000	-	1.0.0	new	Builds update 1.41, with a first profile.	igawa6
+version	0100C8E01DD16000	-	1.0.0	2026-11-30	0.1.10
+note	0100C8E01DD16000	-	1.0.0	about	The frame rate data comes from the FPSLocker Warehouse.
+note	0100C8E01DD16000	-	1.0.0	new	Builds update 1.4.0, with frame rate caps from 20 to 120 fps. 60 fps is the default.	igawa6	1181
+version	0100C9302832C000	-	1.0.0	2026-12-01	0.1.10
+note	0100C9302832C000	-	1.0.0	new	Builds update 1.0.6962, at its own rate or at 60 fps. 60 fps is the default. A Turnip driver is suggested on Qualcomm's own driver.	Filip722	1227
+version	0100C9600A88E000	-	1.0.0	2026-12-01	0.1.10
+note	0100C9600A88E000	-	1.0.0	about	The profile was first made with nx2android's experimental port.
+note	0100C9600A88E000	-	1.0.0	new	Builds update 1.5.3, with a first profile.	zeedif	1066
+version	0100C99024EDE000	-	1.0.1	2026-12-03	0.1.11
+note	0100C99024EDE000	-	1.0.1	fixed	It no longer closes right at the start, as it did with 0.1.10.	ddagent	1527
+version	0100C99024EDE000	-	1.0.0	2026-11-29	0.1.10
+note	0100C99024EDE000	-	1.0.0	new	Builds update 1.0.1.	ddagent	884,912
+version	0100CAC01C2E4000	-	1.0.0	2026-12-01	0.1.10
+note	0100CAC01C2E4000	-	1.0.0	new	Builds update 1.0.7.	Filip722	1209
+version	0100CC80140F8000	-	1.0.0	2026-12-01	0.1.10
+note	0100CC80140F8000	-	1.0.0	about	The profile comes from Banana Native.
+note	0100CC80140F8000	-	1.0.0	new	Builds update 1.1.1, with frame rate caps of 20, 30 and 60 fps. 60 fps is the default. A Turnip driver is suggested on Qualcomm's own driver.	zelkibuilds	1153
+version	0100D1B006744000	-	1.0.0	2026-11-29	0.1.10
+note	0100D1B006744000	-	1.0.0	new	Builds the base game 1.0.0, at 30 or 60 fps. 30 fps is the default. The first start prepares shaders of the game.	Sed-El	623
+version	0100D2D0190A4000	-	1.1.0	2026-11-30	0.1.10
+note	0100D2D0190A4000	-	1.1.0	about	The frame rate data comes from the FPSLocker Warehouse.
+note	0100D2D0190A4000	-	1.1.0	new	Frame rate caps from 20 to 60 fps. 60 fps is the default.	igawa6
+version	0100D2D0190A4000	-	1.0.0	2026-11-29	0.1.10
+note	0100D2D0190A4000	-	1.0.0	about	The profile is tapionallanaire's of the European release.
+note	0100D2D0190A4000	-	1.0.0	new	Builds update 1.70.	tapionallanaire,igawa6	853
+version	0100D9601A994000	-	1.0.0	2026-11-30	0.1.10
+note	0100D9601A994000	-	1.0.0	about	The frame rate data comes from the FPSLocker Warehouse.
+note	0100D9601A994000	-	1.0.0	new	Builds the base game 1.0.0, with frame rate caps from 20 to 120 fps. 60 fps is the default.	igawa6	1187
+version	0100DAE01E4C8000	-	1.0.2	2026-11-25	0.1.8
+note	0100DAE01E4C8000	-	1.0.2	changed	Starts at 60 fps until you pick a frame rate cap. The game's own rate stays a choice.	igawa6
+version	0100DAE01E4C8000	-	1.0.1	2026-11-22	0.1.7
+note	0100DAE01E4C8000	-	1.0.1	fixed	The game takes the player's name.	intermission88	354
+version	0100DAE01E4C8000	-	1.0.0	2026-11-20	0.1.6
+note	0100DAE01E4C8000	-	1.0.0	new	Builds update v655360, with frame rate caps from 20 to 120 fps, as an experiment.	intermission88,igawa6	126
+version	0100DCA0064A6000	-	1.1.5	2026-12-01	0.1.10
+note	0100DCA0064A6000	-	1.1.5	about	Fixed docked resolution is theboy181's Disable Dynamic Resolution.
+note	0100DCA0064A6000	-	1.1.5	changed	Fixed docked resolution is on by default on every driver, and the game no longer lowers its scale with it.	igawa6
+version	0100DCA0064A6000	-	1.1.4	2026-11-30	0.1.10
+note	0100DCA0064A6000	-	1.1.4	fixed	The window light in the lobby shows on every frame.	nckstwrt	1119
+version	0100DCA0064A6000	-	1.1.3	2026-11-28	0.1.10
+note	0100DCA0064A6000	-	1.1.3	shaders	Builds read only the files that hold shaders, so the shader step is faster.	igawa6
+version	0100DCA0064A6000	-	1.1.2	2026-11-25	0.1.8
+note	0100DCA0064A6000	-	1.1.2	shaders	The first start prepares more of the shaders the game needs.	igawa6
+version	0100DCA0064A6000	-	1.1.1	2026-11-22	0.1.7
+note	0100DCA0064A6000	-	1.1.1	fixed	No more coloured dashed lines over walls and floors on Turnip drivers.	igawa6
+version	0100DCA0064A6000	-	1.1.0	2026-11-21	0.1.6
+note	0100DCA0064A6000	-	1.1.0	new	Display Fill: the picture takes the shape of your screen. Not tested on this game.	igawa6
+version	0100DCA0064A6000	-	1.0.0	2026-11-20	0.1.6
+note	0100DCA0064A6000	-	1.0.0	about	The profile comes from Banana Native.
+note	0100DCA0064A6000	-	1.0.0	about	The frame rate data comes from the FPSLocker Warehouse.
+note	0100DCA0064A6000	-	1.0.0	new	Builds update 1.4.0, with frame rate caps from 20 to 120 fps. 30 fps is the default. The first start prepares the shaders of the opening.	igawa6
+note	0100DCA0064A6000	-	1.0.0	new	Fixed docked resolution, an option.	igawa6
+version	0100DCD01F306000	-	1.0.0	2026-11-30	0.1.10
+note	0100DCD01F306000	-	1.0.0	new	Builds the base game 1.0.0, with frame rate caps from 30 to 60 fps. 60 fps is the default.	igawa6	1186
+version	0100DE501433A000	-	1.0.1	2026-11-27	0.1.9
+note	0100DE501433A000	-	1.0.1	fixed	The game no longer crashes at its start on some phones.	intermission88	551
+version	0100DE501433A000	-	1.0.0	2026-11-22	0.1.7
+note	0100DE501433A000	-	1.0.0	new	Builds update 2.0.2.2.	intermission88	330
+version	0100E95004038000	-	1.0.0	2026-11-27	0.1.10
+note	0100E95004038000	-	1.0.0	about	The profile comes from Banana Native.
+note	0100E95004038000	-	1.0.0	new	Builds update 2.1.0, first played on Android.	tapionallanaire	645
+version	0100EAE010560000	-	1.0.1	2026-12-01	0.1.10
+note	0100EAE010560000	-	1.0.1	fixed	Matches keep 60 fps, they ran at 30 fps at every cap.	igawa6
+version	0100EAE010560000	-	1.0.0	2026-11-30	0.1.10
+note	0100EAE010560000	-	1.0.0	new	Builds update v1048576, with frame rate caps up to 60 fps. 60 fps is the default.	igawa6	1185
+version	0100EB100AB42000	-	1.0.2	2026-11-29	0.1.10
+note	0100EB100AB42000	-	1.0.2	fixed	Dark scenes and missing health bars are right.	shamonj03	950
+version	0100EB100AB42000	-	1.0.1	2026-11-29	0.1.10
+note	0100EB100AB42000	-	1.0.1	fixed	The 3D scene is sharp, it was soft and blurry.	shamonj03	951
+version	0100EB100AB42000	-	1.0.0	2026-11-27	0.1.9
+note	0100EB100AB42000	-	1.0.0	new	Builds update 1.1.0. Play it with a Turnip driver.	shamonj03	776
+version	0100ECD018EBE000	-	1.0.0	2026-12-01	0.1.10
+note	0100ECD018EBE000	-	1.0.0	about	The profile comes from Banana Native.
+note	0100ECD018EBE000	-	1.0.0	new	Builds update 1.0.1, at 30 or 60 fps. 60 fps is the default.	Filip722	1271
+version	0100F2C0115B6000	-	1.1.3	2026-11-27	0.1.10
+note	0100F2C0115B6000	-	1.1.3	fixed	Draws need less processor time.	g0giberry	504
+version	0100F2C0115B6000	-	1.1.2	2026-11-25	0.1.8
+note	0100F2C0115B6000	-	1.1.2	shaders	The first start stutters less, shaders of this game are prepared before you play.	igawa6
+version	0100F2C0115B6000	-	1.1.1	2026-11-22	0.1.7
+note	0100F2C0115B6000	-	1.1.1	fixed	Walls and slabs in the Depths caves no longer flicker or stretch.	igawa6
+version	0100F2C0115B6000	-	1.1.0	2026-11-21	0.1.6
+note	0100F2C0115B6000	-	1.1.0	new	Display Fill: the picture takes the shape of your screen. Not tested on this game.	igawa6
+version	0100F2C0115B6000	-	1.0.2	2026-11-20	0.1.6
+note	0100F2C0115B6000	-	1.0.2	fixed	Grass no longer disappears a little after loading.	igawa6
+version	0100F2C0115B6000	-	1.0.1	2026-11-20	0.1.6
+note	0100F2C0115B6000	-	1.0.1	fixed	The pond of the Great Sky Island shows its water and reflections again.	igawa6
+version	0100F2C0115B6000	-	1.0.0	2026-11-19	0.1.5
+note	0100F2C0115B6000	-	1.0.0	about	The profile comes from Banana Native.
+note	0100F2C0115B6000	-	1.0.0	about	The frame rate data comes from the FPSLocker Warehouse.
+note	0100F2C0115B6000	-	1.0.0	new	Builds update 1.4.3, with frame rate caps from 20 to 120 fps. 60 fps is the default.	igawa6
+version	0100F43008C44000	-	1.1.3	2026-12-01	0.1.10
+note	0100F43008C44000	-	1.1.3	fixed	Hair no longer jitters, and nobody falls through the floor in trainer battles.	andradereyes	1247
+version	0100F43008C44000	-	1.1.2	2026-11-29	0.1.10
+note	0100F43008C44000	-	1.1.2	changed	The frame rate cap is marked experimental.	igawa6
+version	0100F43008C44000	-	1.1.1	2026-11-28	0.1.10
+note	0100F43008C44000	-	1.1.1	shaders	Builds read only the files that hold shaders, so the shader step is faster.	igawa6
+version	0100F43008C44000	-	1.1.0	2026-11-21	0.1.6
+note	0100F43008C44000	-	1.1.0	new	Builds on a PC too.	igawa6
+version	0100F43008C44000	-	1.0.0	2026-11-20	0.1.6
+note	0100F43008C44000	-	1.0.0	about	The profile comes from Banana Native.
+note	0100F43008C44000	-	1.0.0	new	Builds update 2.0.2, with frame rate caps from 20 to 120 fps. 30 fps is the default. The first start prepares the shaders of the opening.	igawa6
+version	0100F4300BF2C000	-	1.0.0	2026-11-22	0.1.7
+note	0100F4300BF2C000	-	1.0.0	new	Builds the base game on the phone. The PC builder cannot build it yet.	ssv0225	307,308,309
+version	0100F6701FED4000	-	1.0.0	2026-11-28	0.1.10
+note	0100F6701FED4000	-	1.0.0	new	Builds the base game 1.0.0, with a first profile.	tapionallanaire	581
+version	0100F7E00C70E000	-	1.1.2	2026-12-01	0.1.10
+note	0100F7E00C70E000	-	1.1.2	fixed	Smoother in Hogsmeade at 60 fps.	tapionallanaire,igawa6	1172,1173
+version	0100F7E00C70E000	-	1.1.1	2026-11-27	0.1.9
+note	0100F7E00C70E000	-	1.1.1	fixed	A build on a microSD card finishes.	thehobbit85	692
+version	0100F7E00C70E000	-	1.1.0	2026-11-27	0.1.9
+note	0100F7E00C70E000	-	1.1.0	new	An option that holds 30 fps while the phone is very hot, and says so.	tapionallanaire	513
+note	0100F7E00C70E000	-	1.1.0	fixed	The game stops less often to save its graphics cache.	tapionallanaire	513
+version	0100F7E00C70E000	-	1.0.4	2026-11-27	0.1.9
+note	0100F7E00C70E000	-	1.0.4	fixed	The light of Lumos and other spells no longer stays on screen or flashes white.	tapionallanaire	572
+version	0100F7E00C70E000	-	1.0.3	2026-11-25	0.1.8
+note	0100F7E00C70E000	-	1.0.3	changed	Starts at 60 fps until you pick a frame rate cap. The game's own rate stays a choice.	igawa6
+version	0100F7E00C70E000	-	1.0.2	2026-11-25	0.1.8
+note	0100F7E00C70E000	-	1.0.2	fixed	The list offers the frame rate caps of this game.	igawa6
+version	0100F7E00C70E000	-	1.0.1	2026-11-25	0.1.8
+note	0100F7E00C70E000	-	1.0.1	shaders	The first start prepares more of the shaders the game needs.	igawa6
+version	0100F7E00C70E000	-	1.0.0	2026-11-22	0.1.7
+note	0100F7E00C70E000	-	1.0.0	about	The frame rate data comes from the FPSLocker Warehouse.
+note	0100F7E00C70E000	-	1.0.0	new	Builds update 1.0.5, with frame rate caps from 20 to 60 fps, as an experiment. The first start prepares the shaders of the opening.	tapionallanaire,igawa6	95
+version	0100F8D01A06E000	-	1.0.0	2026-12-01	0.1.10
+note	0100F8D01A06E000	-	1.0.0	new	Builds update 1.1.0. Textures of the game are not mixed up.	ydorb-design	895,896
+version	0100F9D023176000	-	1.0.0	2026-11-25	0.1.8
+note	0100F9D023176000	-	1.0.0	new	Builds the base game 1.0.0, at 60 fps.	dnyan007	426
+version	0100F9F00C696000	-	1.1.1	2026-11-25	0.1.8
+note	0100F9F00C696000	-	1.1.1	shaders	The first start stutters less, shaders of this game are prepared before you play.	igawa6
+version	0100F9F00C696000	-	1.1.0	2026-11-21	0.1.6
+note	0100F9F00C696000	-	1.1.0	new	Display Fill: the picture takes the shape of your screen. Not tested on this game.	igawa6
+version	0100F9F00C696000	-	1.0.1	2026-11-19	0.1.5
+note	0100F9F00C696000	-	1.0.1	fixed	A build no longer ends without the two shaders the game makes while it runs.	igawa6
+version	0100F9F00C696000	-	1.0.0	2026-11-18	0.1.4
+note	0100F9F00C696000	-	1.0.0	new	Builds update 1.0.15, with frame rate caps from 20 to 120 fps. 60 fps is the default.	igawa6
+version	0100FF500E34A000	-	1.0.0	2026-11-29	0.1.10
+note	0100FF500E34A000	-	1.0.0	about	The profile comes from Banana Native.
+note	0100FF500E34A000	-	1.0.0	new	Builds update 1.1.2, at an even 30 fps. Roads in Colony 9 draw right and a crash at the start is gone.	tapionallanaire	640,641,642

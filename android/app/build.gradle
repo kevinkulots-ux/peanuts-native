@@ -409,7 +409,7 @@ android {
         // PEANUTS: one string literal per game, joined when the class loads: one literal of all of them passed javac's 65,535-byte limit for a constant
         // ("constant string too long") at 87 games
         def kIdx = new File(repo, "peanuts/tests/fixtures/kenobi_kits/index.tsv")
-        if (kIdx.isFile()) { nxProfiles = kIdx.getText("UTF-8").readLines().findAll { it && !it.startsWith("#") }.join("\n") }
+        if (kIdx.isFile()) { nxProfiles = kIdx.getText("UTF-8").split("(?m)^(?=[0-9A-Fa-f]{16}\\t)").collect { it.trim().replace("\\", "\\\\").replace("\r", "").replace("\n", "\\n") }.findAll { it && !it.startsWith("#") }.join("\n") }
         buildConfigField 'String', 'NX_PROFILES', 'String.join("\\n", new String[] {' + nxProfiles.split(java.util.regex.Pattern.quote('\\n')).collect { "\"$it\"" }.join(', ') + '})'
         buildConfigField 'String', 'NX_COMMIT', "\"${commit ?: 'unknown'}\""
         buildConfigField 'String', 'NX_BRANCH', "\"${branch ?: 'unknown'}\""

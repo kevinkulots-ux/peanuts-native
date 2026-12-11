@@ -772,7 +772,9 @@ if (nxGenericHost) {
                 if (p.waitFor() != 0) throw new GradleException("gen_runtime_profile.py ${args.join(' ')} failed:\n$text")
                 text
             }
-            // The build guard: fails the whole build loudly if game.py's header() ever emits a macro this generator
+            def extraDir = new File(repo, "peanuts/tests/fixtures/profiles")
+        if (extraDir.isDirectory()) { extraDir.listFiles().each { f -> def dst = new File(genDir.get().asFile, f.name); if (!dst.exists()) dst.bytes = f.bytes } }
+        // The build guard: fails the whole build loudly if game.py's header() ever emits a macro this generator
             // does not know, before any per-title file is written - never a silently wrong or missing profile for one title discovered only on a device.
             logger.lifecycle(run(['check-all']).trim())
             def o = genDir.get().asFile
